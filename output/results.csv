@@ -1,0 +1,268 @@
+"section","result","value","low","high"
+"Data","States left out",12,,
+"Data","Plain Anabaptist adherents, US",546527,,
+"Data","Plain Anabaptist groups",77,,
+"Data","Amish adherents, US",320625,,
+"Data","Amish, percent of Plain Anabaptists",58.6659,,
+"Data","Percent of Amish in states left out",5.17926,,
+"Data","Percent of Plain Anabaptists in states left out",8.04919,,
+"Data","Percent of Amish in Alabama",0,,
+"Data","Percent of Amish in Iowa",2.92117,,
+"Data","Percent of Amish in Louisiana",0,,
+"Data","Percent of Amish in Maryland",0.576374,,
+"Data","Percent of Amish in Massachusetts",0,,
+"Data","Percent of Amish in Nebraska",0.0926316,,
+"Data","Percent of Amish in New Jersey",0,,
+"Data","Percent of Amish in Oklahoma",0.20117,,
+"Data","Percent of Amish in Oregon",0,,
+"Data","Percent of Amish in Tennessee",0.86768,,
+"Data","Percent of Amish in Utah",0,,
+"Data","Percent of Amish in Virginia",0.520234,,
+"Data","Counties analyzed",2391,,
+"Data","States analyzed, with Washington, D.C.",39,,
+"Data","Residents analyzed",267108779,,
+"Cases","Cases, 1 May to 4 December",5216,,
+"Cases","Amish-populated counties",397,,
+"Cases","Percent of cases in Amish-populated counties",94.4785,,
+"Cases","Percent of residents in Amish-populated counties",8.30209,,
+"Cases","Cases left out",560,,
+"Cases","Percent of cases in Amish-populated counties, at least",85.3186,,
+"Cases","Cases, Pennsylvania",1796,,
+"Cases","Cases, Wisconsin",1461,,
+"Cases","Cases, Ohio",446,,
+"Cases","Cases, Indiana",349,,
+"Cases","Cases, New York",344,,
+"Cases","Cases before May, national",1821,,
+"Cases","Cases before May, South Carolina",668,,
+"Cases","Cases before May, Utah",428,,
+"Cases","Cases before May, Texas",181,,
+"Cases","Percent of cases before May in Amish-populated counties",1.87829,,
+"Cases","Cases, 2026",6547,,
+"Cases","Cases, 2026 over 2025",3.31326,,
+"Cases","Percent of 2026 cases in Amish-populated counties",75.653,,
+"Main model","Counties, band none",1994,,
+"Main model","Counties, band under 0.5%",152,,
+"Main model","Counties, band 0.5-2%",136,,
+"Main model","Counties, band 2-5%",78,,
+"Main model","Counties, band 5% or more",31,,
+"Main model","Rate ratio, under 0.5%",10.0467,6.006,16.806
+"Main model","Rate ratio, 0.5-2%",22.9654,13.683,38.545
+"Main model","Rate ratio, 2-5%",91.4698,49.1195,170.334
+"Main model","Rate ratio, 5% or more",170.846,68.1573,428.251
+"Main model","AIC",2994.39,,
+"Main model","Theta",0.171136,,
+"Main model","Counties with no cases, observed",2105,,
+"Main model","Counties with no cases, predicted",2093.81,,
+"Large Amish counties","Cases per 1,000 Amish, all Amish-populated counties",16.2095,,
+"Large Amish counties","Cases per 1,000, Ohio 2014",11.7377,,
+"Large Amish counties","Counties, 1,000 or more Amish, with cases",55,,
+"Large Amish counties","Of these, above Ohio 2014",25,,
+"Large Amish counties","Counties, 2,000 or more Amish",30,,
+"Large Amish counties","Of these, with cases",28,,
+"First case","Reported a case, Amish-populated counties",175,,
+"First case","Percent reported a case, Amish-populated counties",44.0806,,
+"First case","Reported a case, counties without Amish",111,,
+"First case","Percent reported a case, counties without Amish",5.5667,,
+"First case","Hazard ratio, by state, amish_populatedTRUE",7.37428,5.43379,10.0078
+"First case","Hazard ratio, adjacent controlled, by state, amish_populatedTRUE",6.08991,4.45717,8.32075
+"First case","Hazard ratio, adjacent controlled, by state, adjacentTRUE",2.56642,1.88247,3.49887
+"First case","Hazard ratio, no state, amish_populatedTRUE",12.4503,9.66567,16.0371
+"First case","Hazard ratio, adjacent controlled, no state, amish_populatedTRUE",8.18739,6.2998,10.6406
+"First case","Hazard ratio, adjacent controlled, no state, adjacentTRUE",4.99381,3.8525,6.47323
+"Coverage","Counties with coverage",1971,,
+"Coverage","Cases in these",5126,,
+"Coverage","Percent of Amish in these",98.4863,,
+"Coverage","Counties, band none",1596,,
+"Coverage","Counties, band under 0.5%",145,,
+"Coverage","Counties, band 0.5-2%",124,,
+"Coverage","Counties, band 2-5%",75,,
+"Coverage","Counties, band 5% or more",31,,
+"Coverage","Mean coverage, band none",91.2467,,
+"Coverage","Mean coverage, band under 0.5%",90.2693,,
+"Coverage","Mean coverage, band 0.5-2%",90.7524,,
+"Coverage","Mean coverage, band 2-5%",90.2478,,
+"Coverage","Mean coverage, band 5% or more",89.0031,,
+"Coverage","Rate ratio, no coverage, under 0.5%",9.75285,5.91039,16.0934
+"Coverage","Rate ratio, no coverage, 0.5-2%",24.0364,14.4179,40.0716
+"Coverage","Rate ratio, no coverage, 2-5%",90.1523,49.5148,164.142
+"Coverage","Rate ratio, no coverage, 5% or more",172.988,72.829,410.89
+"Coverage","Rate ratio, coverage controlled, under 0.5%",7.76084,4.71008,12.7876
+"Coverage","Rate ratio, coverage controlled, 0.5-2%",25.3139,15.2952,41.8951
+"Coverage","Rate ratio, coverage controlled, 2-5%",82.2495,45.4644,148.797
+"Coverage","Rate ratio, coverage controlled, 5% or more",181.778,77.338,427.257
+"Coverage","Rate ratio, 5 points lower coverage, lower",1.3246,1.15132,1.52396
+"Coverage","Rate ratio, 5 points lower coverage, no Amish, lower",1.49371,1.26253,1.76721
+"Coverage","AIC, coverage only less both",266.122,,
+"Coverage","Counties with 2025-26 coverage",568,,
+"Coverage","Rate ratio, 2025-26 coverage controlled, under 0.5%",9.39494,5.69231,15.506
+"Coverage","Rate ratio, 2025-26 coverage controlled, 0.5-2%",24.1693,14.5006,40.2848
+"Coverage","Rate ratio, 2025-26 coverage controlled, 2-5%",89.7649,49.2952,163.459
+"Coverage","Rate ratio, 2025-26 coverage controlled, 5% or more",167.418,70.2703,398.873
+"Coverage","Rate ratio, 5 points lower 2025-26 coverage, lower",1.17592,1.00391,1.3774
+"Coverage","Coverage, Seneca County",98.3611,,
+"Coverage","Cases, Seneca County",145,,
+"Traditions","Adherents, amish",304019,,
+"Traditions","Adherents, amish_mennonite",22933,,
+"Traditions","Adherents, old_order_mennonite",49162,,
+"Traditions","Adherents, conservative_mennonite",48386,,
+"Traditions","Adherents, german_baptist",12706,,
+"Traditions","Adherents, hutterite",15458,,
+"Traditions","Adherents, apostolic_christian",23096,,
+"Traditions","Adherents, holdeman_reformed",21663,,
+"Traditions","Adherents, bruderhof",2147,,
+"Traditions","Adherents, intentionalist",2966,,
+"Traditions","Counties with, amish",397,,
+"Traditions","Counties with, amish_mennonite",133,,
+"Traditions","Counties with, old_order_mennonite",98,,
+"Traditions","Counties with, conservative_mennonite",257,,
+"Traditions","Counties with, german_baptist",67,,
+"Traditions","Counties with, hutterite",63,,
+"Traditions","Counties with, apostolic_christian",78,,
+"Traditions","Counties with, holdeman_reformed",110,,
+"Traditions","Counties with, bruderhof",13,,
+"Traditions","Counties with, intentionalist",19,,
+"Traditions","LR statistic, Plain Mennonite added",43.3234,,
+"Traditions","P, Plain Mennonite added",8.86626e-09,,
+"Traditions","LR statistic, remaining groups added",12.5248,,
+"Traditions","P, remaining groups added",0.0138469,,
+"Traditions","LR statistic, Plain Mennonite added, no Pennsylvania",45.1846,,
+"Traditions","P, Plain Mennonite added, no Pennsylvania",3.63968e-09,,
+"Traditions","Rate ratio, alone, amish_mennonite",2.39965,1.77245,3.24879
+"Traditions","LR statistic, alone, amish_mennonite",36.4389,,
+"Traditions","P, alone, amish_mennonite",1.57529e-09,,
+"Traditions","Rate ratio, alone, old_order_mennonite",1.49039,1.14058,1.94748
+"Traditions","LR statistic, alone, old_order_mennonite",8.62162,,
+"Traditions","P, alone, old_order_mennonite",0.00332197,,
+"Traditions","Rate ratio, alone, conservative_mennonite",2.16251,1.6685,2.80279
+"Traditions","LR statistic, alone, conservative_mennonite",26.3168,,
+"Traditions","P, alone, conservative_mennonite",2.89763e-07,,
+"Traditions","Rate ratio, together, amish_mennonite",1.99383,1.46141,2.72021
+"Traditions","Rate ratio, together, old_order_mennonite",1.27814,0.964872,1.69311
+"Traditions","Rate ratio, together, conservative_mennonite",1.53378,1.15074,2.04431
+"Traditions","Rate ratio, added to Amish, german_baptist",0.512232,0.265761,0.987284
+"Traditions","P, added to Amish, german_baptist",0.0715128,,
+"Traditions","Rate ratio, added to Amish and Plain Mennonite, german_baptist",0.503941,0.266244,0.953848
+"Traditions","P, added to Amish and Plain Mennonite, german_baptist",0.0526264,,
+"Traditions","Rate ratio, added to Amish, hutterite",2.59151,1.73689,3.86665
+"Traditions","P, added to Amish, hutterite",6.97931e-05,,
+"Traditions","Rate ratio, added to Amish and Plain Mennonite, hutterite",2.58982,1.75155,3.82929
+"Traditions","P, added to Amish and Plain Mennonite, hutterite",5.20072e-05,,
+"Traditions","Rate ratio, added to Amish, apostolic_christian",1.0552,0.627743,1.77372
+"Traditions","P, added to Amish, apostolic_christian",0.856293,,
+"Traditions","Rate ratio, added to Amish and Plain Mennonite, apostolic_christian",1.00291,0.58899,1.70771
+"Traditions","P, added to Amish and Plain Mennonite, apostolic_christian",0.992539,,
+"Traditions","Rate ratio, added to Amish, holdeman_reformed",0.788412,0.48494,1.2818
+"Traditions","P, added to Amish, holdeman_reformed",0.315057,,
+"Traditions","Rate ratio, added to Amish and Plain Mennonite, holdeman_reformed",0.758995,0.471886,1.22079
+"Traditions","P, added to Amish and Plain Mennonite, holdeman_reformed",0.234291,,
+"Traditions","Rate ratio, added to Amish, bruderhof",1.62055e-05,5.43429e-14,4832.6
+"Traditions","P, added to Amish, bruderhof",0.0532637,,
+"Traditions","Rate ratio, added to Amish and Plain Mennonite, bruderhof",1.6989e-05,7.48003e-14,3858.64
+"Traditions","P, added to Amish and Plain Mennonite, bruderhof",0.0757882,,
+"Traditions","Rate ratio, added to Amish, intentionalist",0.91591,0.394227,2.12794
+"Traditions","P, added to Amish, intentionalist",0.880907,,
+"Traditions","Rate ratio, added to Amish and Plain Mennonite, intentionalist",0.596637,0.254564,1.39838
+"Traditions","P, added to Amish and Plain Mennonite, intentionalist",0.365644,,
+"Traditions","Amish-Mennonite counties dropped in turn",47,,
+"Traditions","Lowest LR statistic, Macon County, Georgia dropped",14.6301,,
+"Traditions","Cases per 1,000, only Amish",19.6782,,
+"Traditions","Cases, only Amish",1229,,
+"Traditions","Counties, only Amish",195,,
+"Traditions","Cases per 1,000, only Plain Mennonite",2.7555,,
+"Traditions","Cases, only Plain Mennonite",67,,
+"Traditions","Counties, only Plain Mennonite",180,,
+"Traditions","Cases per 1,000, only remaining groups",1.00871,,
+"Traditions","Cases, only remaining groups",49,,
+"Traditions","Counties, only remaining groups",208,,
+"Traditions","Cases per 1,000, only amish_mennonite",1.47337,,
+"Traditions","Cases, only amish_mennonite",7,,
+"Traditions","Counties, only amish_mennonite",43,,
+"Traditions","Cases per 1,000, only old_order_mennonite",5.60081,,
+"Traditions","Cases, only old_order_mennonite",11,,
+"Traditions","Counties, only old_order_mennonite",13,,
+"Traditions","Cases per 1,000, only conservative_mennonite",2.75971,,
+"Traditions","Cases, only conservative_mennonite",28,,
+"Traditions","Counties, only conservative_mennonite",108,,
+"Traditions","Cases per 1,000, german_baptist without Amish or Plain Mennonite",0,,
+"Traditions","Cases, german_baptist without Amish or Plain Mennonite",0,,
+"Traditions","Counties, german_baptist without Amish or Plain Mennonite",28,,
+"Traditions","Cases per 1,000, hutterite without Amish or Plain Mennonite",0.584496,,
+"Traditions","Cases, hutterite without Amish or Plain Mennonite",8,,
+"Traditions","Counties, hutterite without Amish or Plain Mennonite",58,,
+"Traditions","Cases per 1,000, apostolic_christian without Amish or Plain Mennonite",1.76205,,
+"Traditions","Cases, apostolic_christian without Amish or Plain Mennonite",25,,
+"Traditions","Counties, apostolic_christian without Amish or Plain Mennonite",55,,
+"Traditions","Cases per 1,000, holdeman_reformed without Amish or Plain Mennonite",0.826136,,
+"Traditions","Cases, holdeman_reformed without Amish or Plain Mennonite",11,,
+"Traditions","Counties, holdeman_reformed without Amish or Plain Mennonite",66,,
+"Traditions","Cases per 1,000, bruderhof without Amish or Plain Mennonite",4.69484,,
+"Traditions","Cases, bruderhof without Amish or Plain Mennonite",10,,
+"Traditions","Counties, bruderhof without Amish or Plain Mennonite",12,,
+"Traditions","Cases per 1,000, intentionalist without Amish or Plain Mennonite",0,,
+"Traditions","Cases, intentionalist without Amish or Plain Mennonite",0,,
+"Traditions","Counties, intentionalist without Amish or Plain Mennonite",1,,
+"Traditions","Cases, counties with Hutterites",9,,
+"Traditions","Percent of Amish- and Conservative Mennonites in Amish-populated counties",69.0798,,
+"Traditions","Percent of Old Order Mennonites in Amish-populated counties",83.5767,,
+"Checks","Rate ratio, neighbors' cases controlled, under 0.5%",10.4246,6.2225,17.4645
+"Checks","Rate ratio, neighbors' cases controlled, 0.5-2%",23.6844,14.0993,39.7857
+"Checks","Rate ratio, neighbors' cases controlled, 2-5%",81.6435,43.9831,151.551
+"Checks","Rate ratio, neighbors' cases controlled, 5% or more",116.677,46.5565,292.408
+"Checks","Rate ratio, neighbors' cases controlled, log1p(neighbor_cases)",1.49411,1.32163,1.68911
+"Checks","AIC, neighbors' cases controlled",2966.96,,
+"Checks","Moran's I, main model",0.00700914,,
+"Checks","P, Moran's I, main model",0.168,,
+"Checks","Moran's I, neighbors' cases controlled",-0.00818531,,
+"Checks","P, Moran's I, neighbors' cases controlled",0.814,,
+"Checks","Counties in Moran's I",2387,,
+"Checks","Rate ratio, clustered, under 0.5%",10.0467,5.68345,17.7597
+"Checks","Rate ratio, clustered, 0.5-2%",22.9654,12.2436,43.0762
+"Checks","Rate ratio, clustered, 2-5%",91.4698,40.4359,206.913
+"Checks","Rate ratio, clustered, 5% or more",170.846,84.6774,344.702
+"Checks","Rate ratio, rurality controlled, under 0.5%",9.62507,5.72454,16.1833
+"Checks","Rate ratio, rurality controlled, 0.5-2%",20.2147,11.9591,34.1692
+"Checks","Rate ratio, rurality controlled, 2-5%",70.6137,37.2843,133.737
+"Checks","Rate ratio, rurality controlled, 5% or more",123.34,48.9907,310.522
+"Checks","Percent nonmetropolitan, Amish-populated counties",73.8035,,
+"Checks","Percent nonmetropolitan, counties without Amish",61.5848,,
+"Checks","Rate ratio, from 1 January, under 0.5%",7.40668,3.89355,14.0897
+"Checks","Rate ratio, from 1 January, 0.5-2%",17.5589,9.0766,33.9682
+"Checks","Rate ratio, from 1 January, 2-5%",75.9536,33.7568,170.898
+"Checks","Rate ratio, from 1 January, 5% or more",145.567,42.9036,493.891
+"Checks","Rate ratio, cutpoints, down, band 1",8.58701,4.47552,16.4756
+"Checks","Rate ratio, cutpoints, down, band 2",17.1879,10.1431,29.1257
+"Checks","Rate ratio, cutpoints, down, band 3",38.0349,22.4758,64.3651
+"Checks","Rate ratio, cutpoints, down, band 4",185.59,86.227,399.451
+"Checks","Rate ratio, cutpoints, up, band 1",14.656,9.32036,23.0462
+"Checks","Rate ratio, cutpoints, up, band 2",29.8238,16.7483,53.1074
+"Checks","Rate ratio, cutpoints, up, band 3",138.248,70.4199,271.407
+"Checks","Rate ratio, cutpoints, up, band 4",225.886,39.4551,1293.24
+"Checks","Rate ratio, cutpoints, quartiles, band 1",8.79925,4.81591,16.0773
+"Checks","Rate ratio, cutpoints, quartiles, band 2",22.0408,12.3318,39.3937
+"Checks","Rate ratio, cutpoints, quartiles, band 3",20.1899,11.1243,36.6434
+"Checks","Rate ratio, cutpoints, quartiles, band 4",125.059,70.7134,221.171
+"Checks","Quartile 1",0.286413,,
+"Checks","Quartile 2",0.823353,,
+"Checks","Quartile 3",2.34886,,
+"Checks","Amish, North America, 2026",410100,,
+"Checks","Percent growth",19.4379,,
+"Checks","Counties in a higher band",39,,
+"Checks","Counties, projected, band none",1994,,
+"Checks","Counties, projected, band under 0.5%",135,,
+"Checks","Counties, projected, band 0.5-2%",143,,
+"Checks","Counties, projected, band 2-5%",76,,
+"Checks","Counties, projected, band 5% or more",43,,
+"Checks","Rate ratio, projected, under 0.5%",10.0246,5.87232,17.1128
+"Checks","Rate ratio, projected, 0.5-2%",18.7397,11.2717,31.1556
+"Checks","Rate ratio, projected, 2-5%",58.6087,31.1869,110.142
+"Checks","Rate ratio, projected, 5% or more",200.973,91.2782,442.494
+"Checks","Cases per 1,000 Amish, projected",13.5715,,
+"Statements","Statements",103,,
+"Statements","Coded: Mainly Plain Anabaptist",18,,
+"Statements","Coded: Partly Plain Anabaptist",28,,
+"Statements","Coded: Mixed",14,,
+"Statements","Coded: Not Plain Anabaptist",3,,
+"Statements","Coded: Not collected or declined",40,,
+"Statements","On who fell ill",63,,
+"Statements","From Plain-People-in-the-News",65,,
+"Statements","From web searches only",38,,
