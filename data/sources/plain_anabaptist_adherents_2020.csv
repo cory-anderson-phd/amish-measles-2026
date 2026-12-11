@@ -1,0 +1,1820 @@
+fips,county,state,group_code,congregations,adherents
+45001,Abbeville County,South Carolina,061,1,217
+45001,Abbeville County,South Carolina,FHW,1,128
+45001,Abbeville County,South Carolina,FHF,1,67
+21001,Adair County,Kentucky,031,2,185
+29001,Adair County,Missouri,031,3,317
+29001,Adair County,Missouri,FDT,1,175
+29001,Adair County,Missouri,FJ3,0,3
+40001,Adair County,Oklahoma,031,1,42
+16003,Adams County,Idaho,FHF,1,32
+17001,Adams County,Illinois,031,1,122
+17001,Adams County,Illinois,310,1,152
+18001,Adams County,Indiana,FHJ,1,224
+18001,Adams County,Indiana,031,60,8088
+18001,Adams County,Indiana,061,1,34
+39001,Adams County,Ohio,031,6,501
+39001,Adams County,Ohio,xx,0,1
+42001,Adams County,Pennsylvania,031,1,18
+42001,Adams County,Pennsylvania,FDV,1,71
+42001,Adams County,Pennsylvania,286,1,130
+42001,Adams County,Pennsylvania,FE2,1,79
+42001,Adams County,Pennsylvania,FHK,2,60
+42001,Adams County,Pennsylvania,FDZ,2,53
+42001,Adams County,Pennsylvania,F38,1,29
+53001,Adams County,Washington,FHX,3,316
+45003,Aiken County,South Carolina,FHW,1,124
+08003,Alamosa County,Colorado,031,1,2
+36001,Albany County,New York,070,1,32
+26001,Alcona County,Michigan,FE1,1,54
+37003,Alexander County,North Carolina,061,1,81
+40003,Alfalfa County,Oklahoma,143,1,139
+19005,Allamakee County,Iowa,031,1,244
+26005,Allegan County,Michigan,031,1,13
+24001,Allegany County,Maryland,FDZ,1,34
+24001,Allegany County,Maryland,F38,1,51
+24001,Allegany County,Maryland,FD7,1,92
+36003,Allegany County,New York,031,11,1234
+36003,Allegany County,New York,FHW,1,28
+36003,Allegany County,New York,FHF,1,57
+42003,Allegheny County,Pennsylvania,070,1,13
+18003,Allen County,Indiana,FHJ,1,241
+18003,Allen County,Indiana,031,23,4577
+18003,Allen County,Indiana,040,1,405
+18003,Allen County,Indiana,061,1,82
+18003,Allen County,Indiana,FHF,1,100
+21003,Allen County,Kentucky,FHQ,3,676
+39003,Allen County,Ohio,FF2,1,158
+39003,Allen County,Ohio,F35,1,20
+39003,Allen County,Ohio,379,1,26
+39003,Allen County,Ohio,FHF,1,145
+26007,Alpena County,Michigan,031,1,92
+51007,Amelia County,Virginia,F31,1,16
+51007,Amelia County,Virginia,F38,1,189
+28005,Amite County,Mississippi,F38,1,34
+20003,Anderson County,Kansas,031,3,199
+20003,Anderson County,Kansas,FF2,1,215
+20003,Anderson County,Kansas,F35,0,10
+23001,Androscoggin County,Maine,031,1,62
+31003,Antelope County,Nebraska,031,1,3
+26009,Antrim County,Michigan,031,1,25
+04001,Apache County,Arizona,143,1,30
+19007,Appanoose County,Iowa,031,1,149
+19007,Appanoose County,Iowa,062,1,173
+08005,Arapahoe County,Colorado,FF8,2,30
+08005,Arapahoe County,Colorado,040,1,93
+26011,Arenac County,Michigan,FE1,1,137
+42005,Armstrong County,Pennsylvania,031,7,678
+23003,Aroostook County,Maine,031,6,627
+23003,Aroostook County,Maine,143,1,109
+39005,Ashland County,Ohio,031,23,1877
+39005,Ashland County,Ohio,143,1,150
+39005,Ashland County,Ohio,xx,0,126
+39005,Ashland County,Ohio,FE1,1,177
+39007,Ashtabula County,Ohio,031,33,3725
+39009,Athens County,Ohio,031,2,80
+39009,Athens County,Ohio,062,1,31
+29007,Audrain County,Missouri,031,8,937
+29007,Audrain County,Missouri,424,1,138
+51015,Augusta County,Virginia,061,1,176
+51015,Augusta County,Virginia,FHW,1,58
+51015,Augusta County,Virginia,286,1,126
+51015,Augusta County,Virginia,FJ3,0,86
+41001,Baker County,Oregon,143,1,65
+24510,Baltimore city,Maryland,F27,1,50
+45009,Bamberg County,South Carolina,FD5,1,96
+26013,Baraga County,Michigan,FDT,1,90
+20007,Barber County,Kansas,040,1,50
+54001,Barbour County,West Virginia,031,1,109
+45011,Barnwell County,South Carolina,061,1,85
+45011,Barnwell County,South Carolina,FD5,1,115
+21009,Barren County,Kentucky,031,6,660
+55005,Barron County,Wisconsin,031,6,381
+55005,Barron County,Wisconsin,143,3,604
+26015,Barry County,Michigan,031,2,318
+18005,Bartholomew County,Indiana,FDX,1,85
+29011,Barton County,Missouri,031,2,334
+29011,Barton County,Missouri,040,1,25
+29011,Barton County,Missouri,FEX,1,165
+29011,Barton County,Missouri,282,1,133
+48021,Bastrop County,Texas,040,1,48
+48021,Bastrop County,Texas,FEX,1,12
+48021,Bastrop County,Texas,061,1,57
+29013,Bates County,Missouri,143,1,195
+29013,Bates County,Missouri,FHQ,1,247
+21011,Bath County,Kentucky,031,5,747
+26017,Bay County,Michigan,040,1,130
+55007,Bayfield County,Wisconsin,FJ3,0,8
+46005,Beadle County,South Dakota,FJ2,4,374
+22011,Beauregard Parish,Louisiana,143,2,511
+30001,Beaverhead County,Montana,FHX,1,28
+27005,Becker County,Minnesota,031,2,264
+42009,Bedford County,Pennsylvania,FFT,1,6
+42009,Bedford County,Pennsylvania,286,1,151
+42009,Bedford County,Pennsylvania,xx,1,610
+42009,Bedford County,Pennsylvania,FE2,1,73
+42009,Bedford County,Pennsylvania,FD7,1,157
+42009,Bedford County,Pennsylvania,FJ3,0,117
+42009,Bedford County,Pennsylvania,FHG,1,
+48025,Bee County,Texas,031,1,59
+39013,Belmont County,Ohio,031,2,122
+27007,Beltrami County,Minnesota,FD1,1,36
+27007,Beltrami County,Minnesota,FHF,1,90
+16009,Benewah County,Idaho,278,1,98
+50003,Bennington County,Vermont,F31,1,90
+08011,Bent County,Colorado,FFT,1,8
+05007,Benton County,Arkansas,031,5,449
+05007,Benton County,Arkansas,143,1,234
+29015,Benton County,Missouri,432,2,155
+29015,Benton County,Missouri,FHF,2,102
+53005,Benton County,Washington,FF8,1,36
+34003,Bergen County,New Jersey,FF7,1,41
+54003,Berkeley County,West Virginia,FD7,1,79
+42011,Berks County,Pennsylvania,FHJ,1,194
+42011,Berks County,Pennsylvania,031,2,61
+42011,Berks County,Pennsylvania,FHW,2,182
+42011,Berks County,Pennsylvania,143,1,250
+42011,Berks County,Pennsylvania,FFT,1,167
+42011,Berks County,Pennsylvania,286,1,147
+42011,Berks County,Pennsylvania,FJ4,1,41
+42011,Berks County,Pennsylvania,xx,2,682
+42011,Berks County,Pennsylvania,FE2,1,163
+42011,Berks County,Pennsylvania,FHK,1,75
+42011,Berks County,Pennsylvania,F27,2,335
+42011,Berks County,Pennsylvania,FFU,1,307
+42011,Berks County,Pennsylvania,FDZ,3,397
+42011,Berks County,Pennsylvania,FD2,1,131
+42011,Berks County,Pennsylvania,FF2,1,249
+42011,Berks County,Pennsylvania,F38,2,259
+42011,Berks County,Pennsylvania,FJ3,3,1732
+35001,Bernalillo County,New Mexico,143,1,65
+30003,Big Horn County,Montana,143,1,105
+30003,Big Horn County,Montana,FHX,1,34
+27011,Big Stone County,Minnesota,FJ2,2,230
+30005,Blaine County,Montana,FHX,2,93
+30005,Blaine County,Montana,FHZ,1,80
+42013,Blair County,Pennsylvania,031,2,328
+42013,Blair County,Pennsylvania,286,1,90
+42013,Blair County,Pennsylvania,xx,2,423
+42013,Blair County,Pennsylvania,F38,2,175
+42013,Blair County,Pennsylvania,FJ3,1,107
+51021,Bland County,Virginia,FEZ,1,34
+46009,Bon Homme County,South Dakota,FJ2,1,184
+05009,Boone County,Arkansas,061,2,113
+05009,Boone County,Arkansas,FHS,1,89
+17007,Boone County,Illinois,040,1,68
+51023,Botetourt County,Virginia,061,1,84
+51023,Botetourt County,Virginia,F35,1,9
+16021,Boundary County,Idaho,143,2,490
+16021,Boundary County,Idaho,FF2,1,98
+16021,Boundary County,Idaho,F35,1,80
+16021,Boundary County,Idaho,FHF,1,250
+16021,Boundary County,Idaho,zz,1,
+20011,Bourbon County,Kansas,031,2,184
+20011,Bourbon County,Kansas,040,1,67
+49003,Box Elder County,Utah,F31,1,77
+21021,Boyle County,Kentucky,031,1,14
+12007,Bradford County,Florida,FDT,1,75
+42015,Bradford County,Pennsylvania,FHJ,1,74
+42015,Bradford County,Pennsylvania,031,2,156
+42015,Bradford County,Pennsylvania,FDZ,1,72
+42015,Bradford County,Pennsylvania,F31,1,80
+42015,Bradford County,Pennsylvania,FHV,1,19
+42015,Bradford County,Pennsylvania,FJ3,0,1
+05011,Bradley County,Arkansas,143,1,150
+26023,Branch County,Michigan,031,20,2488
+21025,Breathitt County,Kentucky,F35,0,1
+21027,Breckinridge County,Kentucky,031,3,489
+21027,Breckinridge County,Kentucky,F31,1,86
+30007,Broadwater County,Montana,031,1,104
+36005,Bronx County,New York,F38,1,45
+46011,Brookings County,South Dakota,FJ2,4,348
+12011,Broward County,Florida,FF7,2,45
+12011,Broward County,Florida,040,1,27
+20013,Brown County,Kansas,143,1,148
+39015,Brown County,Ohio,061,1,117
+39015,Brown County,Ohio,xx,1,145
+46013,Brown County,South Dakota,FJ1,1,78
+46015,Brule County,South Dakota,FJ2,2,340
+19019,Buchanan County,Iowa,031,8,1296
+51029,Buckingham County,Virginia,031,2,138
+51029,Buckingham County,Virginia,061,1,39
+42017,Bucks County,Pennsylvania,FDZ,1,42
+55011,Buffalo County,Wisconsin,031,1,121
+17011,Bureau County,Illinois,424,1,388
+13033,Burke County,Georgia,FD5,2,146
+20015,Butler County,Kansas,143,1,210
+21031,Butler County,Kentucky,031,1,113
+42019,Butler County,Pennsylvania,031,1,9
+06007,Butte County,California,282,1,63
+46019,Butte County,South Dakota,143,1,75
+46019,Butte County,South Dakota,F31,1,91
+40015,Caddo County,Oklahoma,143,1,92
+22017,Caddo Parish,Louisiana,432,1,20
+06009,Calaveras County,California,F31,1,64
+21033,Caldwell County,Kentucky,016,1,120
+21033,Caldwell County,Kentucky,031,1,67
+29025,Caldwell County,Missouri,031,1,103
+26025,Calhoun County,Michigan,031,5,429
+29027,Callaway County,Missouri,432,1,62
+21035,Calloway County,Kentucky,031,1,42
+55015,Calumet County,Wisconsin,031,1,74
+42021,Cambria County,Pennsylvania,031,2,285
+51031,Campbell County,Virginia,FHF,1,115
+56005,Campbell County,Wyoming,F31,1,57
+13043,Candler County,Georgia,286,1,139
+47015,Cannon County,Tennessee,FHJ,1,75
+16027,Canyon County,Idaho,F35,1,74
+30009,Carbon County,Montana,031,1,60
+56007,Carbon County,Wyoming,F31,1,80
+24011,Caroline County,Maryland,FDZ,1,70
+05015,Carroll County,Arkansas,424,1,219
+17015,Carroll County,Illinois,062,1,50
+18015,Carroll County,Indiana,286,1,65
+18015,Carroll County,Indiana,FD3,1,129
+18015,Carroll County,Indiana,FF2,3,532
+18015,Carroll County,Indiana,F35,1,197
+24013,Carroll County,Maryland,286,1,132
+29033,Carroll County,Missouri,031,2,160
+39019,Carroll County,Ohio,031,6,937
+39019,Carroll County,Ohio,FHW,1,33
+39019,Carroll County,Ohio,F31,1,118
+47017,Carroll County,Tennessee,031,1,187
+51035,Carroll County,Virginia,FHF,1,110
+21043,Carter County,Kentucky,031,1,30
+21043,Carter County,Kentucky,F31,1,155
+29035,Carter County,Missouri,F31,1,125
+30013,Cascade County,Montana,FHW,1,73
+30013,Cascade County,Montana,FHZ,7,697
+30013,Cascade County,Montana,FHF,2,253
+21045,Casey County,Kentucky,FHJ,2,307
+21045,Casey County,Kentucky,031,2,224
+21045,Casey County,Kentucky,FHW,1,37
+21045,Casey County,Kentucky,143,1,65
+21045,Casey County,Kentucky,xx,1,240
+21045,Casey County,Kentucky,310,1,178
+21045,Casey County,Kentucky,414,1,113
+18017,Cass County,Indiana,FF2,1,164
+19029,Cass County,Iowa,FHJ,1,30
+29037,Cass County,Missouri,FJ3,0,3
+38017,Cass County,North Dakota,FJ2,1,64
+37033,Caswell County,North Carolina,F48,1,33
+36009,Cattaraugus County,New York,031,19,2666
+36009,Cattaraugus County,New York,F31,1,90
+36011,Cayuga County,New York,031,1,135
+36011,Cayuga County,New York,143,1,91
+36011,Cayuga County,New York,286,1,117
+36011,Cayuga County,New York,FJ3,1,366
+24015,Cecil County,Maryland,031,3,208
+24015,Cecil County,Maryland,286,1,164
+24015,Cecil County,Maryland,F27,1,43
+24015,Cecil County,Maryland,FJ3,0,6
+29039,Cedar County,Missouri,031,3,235
+29039,Cedar County,Missouri,xx,0,127
+29039,Cedar County,Missouri,424,1,110
+29039,Cedar County,Missouri,FJ3,0,5
+42027,Centre County,Pennsylvania,031,20,2836
+42027,Centre County,Pennsylvania,F27,2,88
+42027,Centre County,Pennsylvania,FHF,1,51
+17019,Champaign County,Illinois,040,1,141
+39021,Champaign County,Ohio,FHW,1,45
+29041,Chariton County,Missouri,031,1,112
+24017,Charles County,Maryland,031,6,769
+24017,Charles County,Maryland,FEY,1,61
+46023,Charles Mix County,South Dakota,FJ2,4,477
+26029,Charlevoix County,Michigan,031,1,40
+26029,Charlevoix County,Michigan,FD1,1,52
+51037,Charlotte County,Virginia,031,3,458
+51037,Charlotte County,Virginia,FJ3,0,5
+36013,Chautauqua County,New York,031,15,1329
+36013,Chautauqua County,New York,FD2,1,105
+36017,Chenango County,New York,031,3,221
+42029,Chester County,Pennsylvania,031,29,3871
+42029,Chester County,Pennsylvania,040,1,53
+42029,Chester County,Pennsylvania,286,1,147
+42029,Chester County,Pennsylvania,xx,0,11
+42029,Chester County,Pennsylvania,FJ3,0,13
+47023,Chester County,Tennessee,143,1,0
+45025,Chesterfield County,South Carolina,143,1,108
+19037,Chickasaw County,Iowa,xx,1,178
+19037,Chickasaw County,Iowa,FJ3,0,78
+28017,Chickasaw County,Mississippi,143,1,200
+26033,Chippewa County,Michigan,031,1,131
+55017,Chippewa County,Wisconsin,031,3,187
+55017,Chippewa County,Wisconsin,xx,1,246
+55017,Chippewa County,Wisconsin,FJ3,0,23
+30015,Chouteau County,Montana,FHZ,1,99
+21047,Christian County,Kentucky,031,11,1602
+21047,Christian County,Kentucky,xx,1,412
+21047,Christian County,Kentucky,FJ3,0,4
+41005,Clackamas County,Oregon,040,1,26
+41005,Clackamas County,Oregon,FD8,1,94
+53009,Clallam County,Washington,143,1,0
+26035,Clare County,Michigan,031,12,1195
+26035,Clare County,Michigan,F38,1,109
+42031,Clarion County,Pennsylvania,031,8,825
+42031,Clarion County,Pennsylvania,F31,1,153
+18019,Clark County,Indiana,031,1,64
+29045,Clark County,Missouri,031,1,194
+29045,Clark County,Missouri,FJ3,0,37
+39023,Clark County,Ohio,FF2,1,79
+46025,Clark County,South Dakota,FJ1,1,130
+46025,Clark County,South Dakota,FJ2,4,504
+55019,Clark County,Wisconsin,031,17,2379
+55019,Clark County,Wisconsin,286,2,397
+55019,Clark County,Wisconsin,xx,6,2506
+55019,Clark County,Wisconsin,FFU,1,377
+55019,Clark County,Wisconsin,F31,2,267
+55019,Clark County,Wisconsin,FJ3,2,940
+55019,Clark County,Wisconsin,FHG,1,
+19039,Clarke County,Iowa,031,1,213
+05021,Clay County,Arkansas,143,1,59
+17025,Clay County,Illinois,031,2,86
+20027,Clay County,Kansas,031,1,36
+20027,Clay County,Kansas,324,1,21
+21051,Clay County,Kentucky,FD7,1,77
+27027,Clay County,Minnesota,FJ2,1,189
+28025,Clay County,Mississippi,143,1,157
+19043,Clayton County,Iowa,031,1,411
+42033,Clearfield County,Pennsylvania,031,7,862
+16035,Clearwater County,Idaho,070,1,19
+27029,Clearwater County,Minnesota,031,2,224
+27029,Clearwater County,Minnesota,414,1,54
+05023,Cleburne County,Arkansas,FHW,1,25
+18023,Clinton County,Indiana,FF2,1,190
+36019,Clinton County,New York,031,1,106
+42035,Clinton County,Pennsylvania,031,14,1989
+42035,Clinton County,Pennsylvania,F27,1,65
+26037,Clinton County,Michigan,FHG,1,
+28027,Coahoma County,Mississippi,143,1,245
+40029,Coal County,Oklahoma,031,1,126
+04003,Cochise County,Arizona,143,1,90
+04003,Cochise County,Arizona,FD6,1,34
+17029,Coles County,Illinois,031,5,594
+36021,Columbia County,New York,F31,1,66
+42037,Columbia County,Pennsylvania,031,3,265
+42037,Columbia County,Pennsylvania,286,1,123
+55021,Columbia County,Wisconsin,031,4,432
+39029,Columbiana County,Ohio,031,4,435
+39029,Columbiana County,Ohio,061,1,58
+39029,Columbiana County,Ohio,143,1,145
+39029,Columbiana County,Ohio,F38,1,157
+39029,Columbiana County,Ohio,FD9,1,151
+39029,Columbiana County,Ohio,FHG,1,
+06011,Colusa County,California,143,1,100
+08021,Conejos County,Colorado,031,2,232
+17031,Cook County,Illinois,040,1,142
+29053,Cooper County,Missouri,031,2,188
+36023,Cortland County,New York,031,2,337
+39031,Coshocton County,Ohio,031,30,2533
+39031,Coshocton County,Ohio,061,2,191
+27033,Cottonwood County,Minnesota,FHY,1,143
+27033,Cottonwood County,Minnesota,FJ1,1,57
+28031,Covington County,Mississippi,C51,1,4
+28031,Covington County,Mississippi,FHF,1,60
+40035,Craig County,Oklahoma,031,1,69
+17033,Crawford County,Illinois,031,3,413
+17033,Crawford County,Illinois,432,1,19
+18025,Crawford County,Indiana,031,1,64
+29055,Crawford County,Missouri,FDT,1,48
+39033,Crawford County,Ohio,xx,0,24
+39033,Crawford County,Ohio,FJ3,0,3
+42039,Crawford County,Pennsylvania,031,38,4661
+42039,Crawford County,Pennsylvania,061,1,145
+42039,Crawford County,Pennsylvania,FHW,1,40
+42039,Crawford County,Pennsylvania,286,2,249
+42039,Crawford County,Pennsylvania,F31,1,65
+42039,Crawford County,Pennsylvania,FD2,1,55
+42039,Crawford County,Pennsylvania,FHF,2,215
+55023,Crawford County,Wisconsin,031,2,262
+21055,Crittenden County,Kentucky,031,4,422
+56011,Crook County,Wyoming,031,1,175
+21057,Cumberland County,Kentucky,432,1,116
+34011,Cumberland County,New Jersey,286,1,125
+34011,Cumberland County,New Jersey,FD2,1,30
+42041,Cumberland County,Pennsylvania,031,4,749
+42041,Cumberland County,Pennsylvania,143,1,160
+42041,Cumberland County,Pennsylvania,FDW,1,130
+42041,Cumberland County,Pennsylvania,FFT,1,27
+42041,Cumberland County,Pennsylvania,286,2,342
+42041,Cumberland County,Pennsylvania,xx,3,1462
+42041,Cumberland County,Pennsylvania,FHK,1,8
+42041,Cumberland County,Pennsylvania,F31,1,30
+42041,Cumberland County,Pennsylvania,F38,1,180
+42041,Cumberland County,Pennsylvania,379,1,5
+42041,Cumberland County,Pennsylvania,FJ3,1,517
+47035,Cumberland County,Tennessee,278,1,149
+51049,Cumberland County,Virginia,031,1,68
+51049,Cumberland County,Virginia,FHW,1,123
+08027,Custer County,Colorado,031,2,172
+08027,Custer County,Colorado,FHW,1,100
+16037,Custer County,Idaho,143,1,49
+40039,Custer County,Oklahoma,061,1,28
+40039,Custer County,Oklahoma,143,1,106
+39035,Cuyahoga County,Ohio,FF7,1,45
+27037,Dakota County,Minnesota,040,1,96
+48111,Dallam County,Texas,143,2,358
+01047,Dallas County,Alabama,432,1,27
+19049,Dallas County,Iowa,FFT,1,160
+19049,Dallas County,Iowa,324,1,64
+29059,Dallas County,Missouri,031,1,107
+29059,Dallas County,Missouri,F31,1,215
+29059,Dallas County,Missouri,414,1,301
+29059,Dallas County,Missouri,424,1,1076
+48113,Dallas County,Texas,040,1,14
+39037,Darke County,Ohio,FHS,1,31
+39037,Darke County,Ohio,FHT,1,104
+39037,Darke County,Ohio,FF2,4,405
+39037,Darke County,Ohio,F35,2,224
+39037,Darke County,Ohio,C51,2,183
+42043,Dauphin County,Pennsylvania,031,13,1468
+42043,Dauphin County,Pennsylvania,FHW,3,138
+42043,Dauphin County,Pennsylvania,286,1,0
+42043,Dauphin County,Pennsylvania,FE2,1,53
+42043,Dauphin County,Pennsylvania,F38,1,94
+42043,Dauphin County,Pennsylvania,FJ3,0,70
+47037,Davidson County,Tennessee,040,1,27
+18027,Daviess County,Indiana,031,30,5106
+18027,Daviess County,Indiana,061,1,214
+18027,Daviess County,Indiana,FDT,1,77
+18027,Daviess County,Indiana,FHW,2,86
+18027,Daviess County,Indiana,FD1,1,142
+18027,Daviess County,Indiana,FHH,3,944
+18027,Daviess County,Indiana,432,1,27
+29061,Daviess County,Missouri,031,8,657
+29061,Daviess County,Missouri,FHW,1,27
+29061,Daviess County,Missouri,143,1,148
+29061,Daviess County,Missouri,FJ4,1,101
+29061,Daviess County,Missouri,FHY,1,61
+29061,Daviess County,Missouri,414,1,141
+19051,Davis County,Iowa,031,15,1768
+19051,Davis County,Iowa,040,1,100
+19051,Davis County,Iowa,FEX,1,35
+19051,Davis County,Iowa,143,1,130
+19051,Davis County,Iowa,FJ3,0,78
+35011,De Baca County,New Mexico,143,1,60
+18031,Decatur County,Indiana,031,1,46
+19053,Decatur County,Iowa,031,4,415
+19053,Decatur County,Iowa,040,1,49
+19053,Decatur County,Iowa,061,1,148
+19053,Decatur County,Iowa,FHW,1,62
+39039,Defiance County,Ohio,031,3,137
+39039,Defiance County,Ohio,061,1,31
+18033,DeKalb County,Indiana,FHJ,1,35
+18033,DeKalb County,Indiana,FHW,1,75
+29063,DeKalb County,Missouri,282,1,81
+19055,Delaware County,Iowa,031,2,264
+39041,Delaware County,Ohio,286,1,45
+08029,Delta County,Colorado,031,1,18
+08029,Delta County,Colorado,FHW,1,18
+08029,Delta County,Colorado,424,1,107
+26041,Delta County,Michigan,031,1,62
+29065,Dent County,Missouri,062,1,82
+19057,Des Moines County,Iowa,040,2,496
+05041,Desha County,Arkansas,143,1,225
+12027,DeSoto County,Florida,143,1,95
+12027,DeSoto County,Florida,286,1,108
+28033,DeSoto County,Mississippi,FHW,1,20
+38021,Dickey County,North Dakota,FJ2,1,163
+47043,Dickson County,Tennessee,278,1,144
+51053,Dinwiddie County,Virginia,061,1,74
+11001,District of Columbia,District of Columbia,432,1,5
+27039,Dodge County,Minnesota,FD1,1,100
+55027,Dodge County,Wisconsin,031,1,55
+35013,Doña Ana County,New Mexico,F35,1,27
+17041,Douglas County,Illinois,031,20,2282
+17041,Douglas County,Illinois,061,1,161
+17041,Douglas County,Illinois,FHW,1,114
+17041,Douglas County,Illinois,143,1,133
+20045,Douglas County,Kansas,FF2,1,51
+20045,Douglas County,Kansas,F35,1,83
+27041,Douglas County,Minnesota,143,1,117
+46043,Douglas County,South Dakota,FJ2,1,73
+55033,Dunn County,Wisconsin,031,3,47
+55033,Dunn County,Wisconsin,FDT,1,42
+37061,Duplin County,North Carolina,F31,1,104
+37063,Durham County,North Carolina,070,1,5
+22035,East Carroll Parish,Louisiana,143,1,108
+26045,Eaton County,Michigan,031,4,450
+55035,Eau Claire County,Wisconsin,031,9,1115
+55035,Eau Claire County,Wisconsin,F31,1,128
+21061,Edmonson County,Kentucky,031,1,20
+21061,Edmonson County,Kentucky,FF1,1,57
+46045,Edmunds County,South Dakota,FJ2,4,479
+08041,El Paso County,Colorado,FF7,1,206
+20049,Elk County,Kansas,031,1,103
+18039,Elkhart County,Indiana,031,71,7886
+18039,Elkhart County,Indiana,FFS,2,471
+18039,Elkhart County,Indiana,061,1,32
+18039,Elkhart County,Indiana,FHW,2,344
+18039,Elkhart County,Indiana,143,1,99
+18039,Elkhart County,Indiana,FFT,1,4
+18039,Elkhart County,Indiana,xx,3,667
+18039,Elkhart County,Indiana,FD1,2,180
+18039,Elkhart County,Indiana,FHS,1,56
+18039,Elkhart County,Indiana,FHT,1,162
+18039,Elkhart County,Indiana,FF2,1,201
+18039,Elkhart County,Indiana,F35,1,40
+18039,Elkhart County,Indiana,FHF,1,247
+18039,Elkhart County,Indiana,FHR,1,192
+18039,Elkhart County,Indiana,FE1,2,656
+18039,Elkhart County,Indiana,FHG,1,
+26047,Emmet County,Michigan,031,1,55
+42049,Erie County,Pennsylvania,031,4,189
+42049,Erie County,Pennsylvania,FF8,1,28
+42049,Erie County,Pennsylvania,F38,1,62
+12033,Escambia County,Florida,143,2,280
+12033,Escambia County,Florida,F38,1,105
+36031,Essex County,New York,031,1,103
+32011,Eureka County,Nevada,FHF,1,50
+39045,Fairfield County,Ohio,031,2,110
+39045,Fairfield County,Ohio,FFS,1,99
+48145,Falls County,Texas,061,1,95
+48145,Falls County,Texas,FHW,1,43
+48145,Falls County,Texas,432,1,52
+46049,Faulk County,South Dakota,FJ1,2,271
+46049,Faulk County,South Dakota,FJ2,1,115
+51061,Fauquier County,Virginia,061,1,90
+51061,Fauquier County,Virginia,432,1,48
+51061,Fauquier County,Virginia,FJ3,0,2
+17051,Fayette County,Illinois,414,1,94
+18041,Fayette County,Indiana,031,1,62
+19065,Fayette County,Iowa,031,1,132
+19065,Fayette County,Iowa,040,1,71
+19065,Fayette County,Iowa,FEX,1,30
+19065,Fayette County,Iowa,143,1,90
+39047,Fayette County,Ohio,FD7,1,147
+42051,Fayette County,Pennsylvania,070,2,497
+47047,Fayette County,Tennessee,278,1,118
+47047,Fayette County,Tennessee,379,1,5
+47049,Fentress County,Tennessee,031,1,48
+47049,Fentress County,Tennessee,FEZ,1,64
+30027,Fergus County,Montana,031,2,211
+30027,Fergus County,Montana,FHX,5,230
+27045,Fillmore County,Minnesota,031,9,951
+21069,Fleming County,Kentucky,031,9,772
+21069,Fleming County,Kentucky,282,1,130
+21069,Fleming County,Kentucky,FF3,1,45
+19067,Floyd County,Iowa,xx,0,274
+19067,Floyd County,Iowa,FDZ,1,71
+19067,Floyd County,Iowa,FJ3,0,113
+51063,Floyd County,Virginia,FHF,1,100
+51065,Fluvanna County,Virginia,FHK,0,5
+55039,Fond du Lac County,Wisconsin,031,1,19
+17053,Ford County,Illinois,FEX,1,100
+20057,Ford County,Kansas,143,1,45
+42053,Forest County,Pennsylvania,031,3,397
+18045,Fountain County,Indiana,432,1,41
+16041,Franklin County,Idaho,F38,1,34
+17055,Franklin County,Illinois,286,1,189
+20059,Franklin County,Kansas,FF2,1,89
+36033,Franklin County,New York,031,6,704
+36033,Franklin County,New York,xx,2,288
+37069,Franklin County,North Carolina,F31,1,62
+39049,Franklin County,Ohio,FF8,1,8
+39049,Franklin County,Ohio,040,1,38
+42055,Franklin County,Pennsylvania,031,9,1328
+42055,Franklin County,Pennsylvania,FHW,1,98
+42055,Franklin County,Pennsylvania,FDW,3,292
+42055,Franklin County,Pennsylvania,FFT,1,106
+42055,Franklin County,Pennsylvania,286,2,406
+42055,Franklin County,Pennsylvania,xx,1,379
+42055,Franklin County,Pennsylvania,FHK,1,38
+42055,Franklin County,Pennsylvania,282,1,99
+42055,Franklin County,Pennsylvania,F31,1,97
+42055,Franklin County,Pennsylvania,FF2,4,764
+42055,Franklin County,Pennsylvania,F35,1,107
+42055,Franklin County,Pennsylvania,324,2,389
+42055,Franklin County,Pennsylvania,F38,1,152
+42055,Franklin County,Pennsylvania,FHF,6,553
+42055,Franklin County,Pennsylvania,FD7,2,468
+42055,Franklin County,Pennsylvania,FJ3,0,67
+47051,Franklin County,Tennessee,061,1,129
+47051,Franklin County,Tennessee,FHW,1,60
+51067,Franklin County,Virginia,FF2,3,771
+51067,Franklin County,Virginia,F35,1,111
+53021,Franklin County,Washington,143,1,249
+53021,Franklin County,Washington,FF2,1,147
+53021,Franklin County,Washington,F35,1,128
+51069,Frederick County,Virginia,F38,1,80
+08043,Fremont County,Colorado,031,1,42
+08043,Fremont County,Colorado,FHW,1,152
+06019,Fresno County,California,FF7,1,30
+06019,Fresno County,California,FD6,1,130
+05049,Fulton County,Arkansas,031,1,113
+05049,Fulton County,Arkansas,424,1,185
+13121,Fulton County,Georgia,040,1,59
+17057,Fulton County,Illinois,031,1,75
+18049,Fulton County,Indiana,031,1,16
+18049,Fulton County,Indiana,xx,2,70
+36035,Fulton County,New York,xx,1,35
+39051,Fulton County,Ohio,FFT,1,64
+39051,Fulton County,Ohio,379,1,5
+42057,Fulton County,Pennsylvania,FHW,1,49
+42057,Fulton County,Pennsylvania,FDZ,1,85
+39053,Gallia County,Ohio,031,7,875
+39053,Gallia County,Ohio,F31,1,95
+40047,Garfield County,Oklahoma,F35,0,2
+21079,Garrard County,Kentucky,031,1,107
+24023,Garrett County,Maryland,031,3,322
+24023,Garrett County,Maryland,FFT,1,6
+24023,Garrett County,Maryland,282,1,158
+24023,Garrett County,Maryland,FHF,1,120
+39055,Geauga County,Ohio,031,79,9549
+39055,Geauga County,Ohio,061,1,127
+39055,Geauga County,Ohio,FD1,1,35
+26049,Genesee County,Michigan,FEX,1,7
+29075,Gentry County,Missouri,031,1,66
+47053,Gibson County,Tennessee,031,1,122
+47053,Gibson County,Tennessee,282,1,107
+47055,Giles County,Tennessee,278,1,122
+51071,Giles County,Virginia,031,1,122
+30035,Glacier County,Montana,FHZ,6,626
+26051,Gladwin County,Michigan,031,11,1068
+06021,Glenn County,California,143,2,353
+30037,Golden Valley County,Montana,FHZ,1,102
+27049,Goodhue County,Minnesota,F31,1,160
+16047,Gooding County,Idaho,143,1,35
+56015,Goshen County,Wyoming,016,1,63
+20063,Gove County,Kansas,FFT,1,99
+20063,Gove County,Kansas,FF2,1,121
+20063,Gove County,Kansas,F35,1,58
+40051,Grady County,Oklahoma,143,2,272
+38035,Grand Forks County,North Dakota,FJ2,1,152
+26055,Grand Traverse County,Michigan,FD1,1,112
+20067,Grant County,Kansas,143,1,181
+41023,Grant County,Oregon,F31,1,39
+41023,Grant County,Oregon,FHF,1,39
+53025,Grant County,Washington,FHX,1,151
+54023,Grant County,West Virginia,F48,1,32
+55043,Grant County,Wisconsin,031,7,999
+55043,Grant County,Wisconsin,xx,2,300
+55043,Grant County,Wisconsin,424,1,72
+55043,Grant County,Wisconsin,FJ3,2,209
+46051,Grant County,South Dakota,FHG,1,
+26057,Gratiot County,Michigan,031,1,11
+26057,Gratiot County,Michigan,143,2,415
+26057,Gratiot County,Michigan,xx,0,15
+21083,Graves County,Kentucky,031,2,298
+21083,Graves County,Kentucky,143,2,372
+21083,Graves County,Kentucky,310,1,64
+20069,Gray County,Kansas,143,5,1089
+21085,Grayson County,Kentucky,016,1,140
+21085,Grayson County,Kentucky,031,4,281
+21085,Grayson County,Kentucky,FF1,1,47
+21085,Grayson County,Kentucky,FHM,1,99
+31077,Greeley County,Nebraska,143,1,150
+21087,Green County,Kentucky,016,1,96
+55045,Green County,Wisconsin,031,3,152
+55047,Green Lake County,Wisconsin,031,9,1047
+54025,Greenbrier County,West Virginia,432,1,17
+17061,Greene County,Illinois,062,1,74
+18055,Greene County,Indiana,FHJ,1,190
+18055,Greene County,Indiana,062,1,41
+18055,Greene County,Indiana,432,1,164
+36039,Greene County,New York,070,1,225
+47059,Greene County,Tennessee,FFS,1,41
+47059,Greene County,Tennessee,278,1,185
+51079,Greene County,Virginia,061,1,108
+51079,Greene County,Virginia,F48,1,71
+21089,Greenup County,Kentucky,031,1,89
+20073,Greenwood County,Kansas,040,1,55
+20073,Greenwood County,Kansas,FEX,1,16
+29079,Grundy County,Missouri,031,6,490
+29079,Grundy County,Missouri,xx,0,6
+29079,Grundy County,Missouri,FD3,1,167
+47061,Grundy County,Tennessee,FDY,1,63
+39059,Guernsey County,Ohio,031,10,806
+39059,Guernsey County,Ohio,FFS,1,238
+39059,Guernsey County,Ohio,061,1,78
+48189,Hale County,Texas,F31,1,101
+51083,Halifax County,Virginia,031,3,408
+51083,Halifax County,Virginia,F48,1,105
+47063,Hamblen County,Tennessee,031,1,103
+17065,Hamilton County,Illinois,031,1,80
+17065,Hamilton County,Illinois,286,1,100
+46057,Hamlin County,South Dakota,FJ2,2,125
+25013,Hampden County,Massachusetts,F31,1,92
+54027,Hampshire County,West Virginia,031,1,36
+54027,Hampshire County,West Virginia,061,1,110
+25015,Hampshire County,Massachusetts,FHG,1,
+18059,Hancock County,Indiana,FHF,1,81
+21091,Hancock County,Kentucky,031,1,139
+46059,Hand County,South Dakota,FJ2,1,148
+46061,Hanson County,South Dakota,FJ1,1,51
+46061,Hanson County,South Dakota,FJ2,3,306
+46061,Hanson County,South Dakota,FHG,1,
+47069,Hardeman County,Tennessee,FHW,1,38
+21093,Hardin County,Kentucky,031,3,236
+39065,Hardin County,Ohio,031,9,1051
+39065,Hardin County,Ohio,286,1,172
+47071,Hardin County,Tennessee,432,1,49
+41025,Harney County,Oregon,143,1,85
+48201,Harris County,Texas,143,1,15
+21097,Harrison County,Kentucky,031,1,136
+21097,Harrison County,Kentucky,062,1,129
+29081,Harrison County,Missouri,031,1,379
+39067,Harrison County,Ohio,031,4,429
+54033,Harrison County,West Virginia,FHF,1,53
+51660,Harrisonburg city,Virginia,F48,1,0
+13147,Hart County,Georgia,FHW,1,30
+13147,Hart County,Georgia,143,1,170
+21099,Hart County,Kentucky,031,22,2486
+09003,Hartford County,Connecticut,143,1,0
+20079,Harvey County,Kansas,143,3,698
+37089,Henderson County,North Carolina,FHW,1,33
+47077,Henderson County,Tennessee,FDY,1,128
+27053,Hennepin County,Minnesota,070,1,5
+51087,Henrico County,Virginia,FF8,1,60
+18065,Henry County,Indiana,031,2,249
+21103,Henry County,Kentucky,031,3,287
+29083,Henry County,Missouri,031,3,284
+47079,Henry County,Tennessee,031,2,169
+47079,Henry County,Tennessee,061,1,83
+47079,Henry County,Tennessee,278,1,157
+36043,Herkimer County,New York,031,5,527
+36043,Herkimer County,New York,070,1,17
+36043,Herkimer County,New York,286,1,92
+36043,Herkimer County,New York,xx,1,66
+29085,Hickory County,Missouri,031,2,182
+48215,Hidalgo County,Texas,040,1,10
+39071,Highland County,Ohio,031,6,570
+39071,Highland County,Ohio,061,1,91
+39071,Highland County,Ohio,143,1,155
+39071,Highland County,Ohio,xx,0,26
+39071,Highland County,Ohio,FHQ,1,187
+51091,Highland County,Virginia,031,1,62
+51091,Highland County,Virginia,F48,1,79
+30041,Hill County,Montana,FHX,1,75
+30041,Hill County,Montana,FHZ,4,419
+48217,Hill County,Texas,432,1,251
+12057,Hillsborough County,Florida,FHP,2,58
+26059,Hillsdale County,Michigan,031,9,823
+39073,Hocking County,Ohio,031,1,25
+39073,Hocking County,Ohio,FHF,1,85
+39075,Holmes County,Ohio,FHJ,2,347
+39075,Holmes County,Ohio,031,186,19793
+39075,Holmes County,Ohio,FFS,3,614
+39075,Holmes County,Ohio,061,1,117
+39075,Holmes County,Ohio,062,1,64
+39075,Holmes County,Ohio,FD1,1,120
+39075,Holmes County,Ohio,FHS,0,1
+39075,Holmes County,Ohio,432,2,168
+39075,Holmes County,Ohio,FHF,6,1243
+39075,Holmes County,Ohio,FHG,1,
+31089,Holt County,Nebraska,031,1,68
+02105,Hoonah-Angoon Census Area,Alaska,FHS,0,2
+21107,Hopkins County,Kentucky,143,1,53
+05061,Howard County,Arkansas,424,1,120
+18067,Howard County,Indiana,031,2,86
+18067,Howard County,Indiana,061,1,169
+18067,Howard County,Indiana,FFT,1,22
+18067,Howard County,Indiana,FHF,1,19
+19089,Howard County,Iowa,031,3,191
+19089,Howard County,Iowa,143,1,230
+19089,Howard County,Iowa,xx,1,272
+19089,Howard County,Iowa,FJ3,0,16
+29091,Howell County,Missouri,031,1,71
+06023,Humboldt County,California,F31,1,130
+47085,Humphreys County,Tennessee,061,1,73
+48231,Hunt County,Texas,278,1,141
+42061,Huntingdon County,Pennsylvania,031,2,222
+42061,Huntingdon County,Pennsylvania,F31,1,118
+42061,Huntingdon County,Pennsylvania,FJ3,0,5
+39077,Huron County,Ohio,031,1,108
+39077,Huron County,Ohio,xx,1,320
+39077,Huron County,Ohio,FDX,1,50
+46067,Hutchinson County,South Dakota,031,1,80
+46067,Hutchinson County,South Dakota,FJ2,5,741
+37095,Hyde County,North Carolina,F31,1,130
+16049,Idaho County,Idaho,278,1,64
+06025,Imperial County,California,FFT,1,4
+42063,Indiana County,Pennsylvania,031,25,2708
+42063,Indiana County,Pennsylvania,286,1,74
+42063,Indiana County,Pennsylvania,282,1,155
+42063,Indiana County,Pennsylvania,414,1,183
+26065,Ingham County,Michigan,031,1,62
+26067,Ionia County,Michigan,286,1,89
+26067,Ionia County,Michigan,xx,0,26
+26069,Iosco County,Michigan,031,1,125
+55049,Iowa County,Wisconsin,031,2,59
+55049,Iowa County,Wisconsin,FJ3,0,26
+37097,Iredell County,North Carolina,031,3,12
+37097,Iredell County,North Carolina,FHG,1,
+17075,Iroquois County,Illinois,040,1,200
+17075,Iroquois County,Illinois,FHN,1,50
+26073,Isabella County,Michigan,031,7,695
+26073,Isabella County,Michigan,FHF,1,34
+17077,Jackson County,Illinois,031,4,529
+19097,Jackson County,Iowa,424,1,102
+21109,Jackson County,Kentucky,031,1,138
+26075,Jackson County,Michigan,031,1,51
+29095,Jackson County,Missouri,040,1,65
+29095,Jackson County,Missouri,FFT,1,77
+39079,Jackson County,Ohio,031,7,875
+39079,Jackson County,Ohio,061,1,128
+54035,Jackson County,West Virginia,FD6,1,45
+55053,Jackson County,Wisconsin,031,9,827
+13159,Jasper County,Georgia,FD5,1,53
+18073,Jasper County,Indiana,040,1,195
+18075,Jay County,Indiana,031,14,1272
+05069,Jefferson County,Arkansas,143,1,115
+13163,Jefferson County,Georgia,143,2,493
+17081,Jefferson County,Illinois,031,3,453
+17081,Jefferson County,Illinois,FDZ,1,79
+18077,Jefferson County,Indiana,016,1,139
+18077,Jefferson County,Indiana,031,3,207
+18077,Jefferson County,Indiana,FHW,1,32
+19101,Jefferson County,Iowa,031,1,149
+20087,Jefferson County,Kansas,278,1,129
+36045,Jefferson County,New York,031,3,333
+36045,Jefferson County,New York,432,1,95
+36045,Jefferson County,New York,FJ3,0,41
+41031,Jefferson County,Oregon,FD8,1,77
+42065,Jefferson County,Pennsylvania,031,20,2055
+18079,Jennings County,Indiana,031,1,162
+46073,Jerauld County,South Dakota,FJ2,1,126
+16053,Jerome County,Idaho,143,1,184
+05071,Johnson County,Arkansas,424,1,176
+17087,Johnson County,Illinois,031,1,134
+19103,Johnson County,Iowa,031,7,934
+19103,Johnson County,Iowa,040,1,46
+19103,Johnson County,Iowa,061,1,126
+19103,Johnson County,Iowa,F31,1,17
+21115,Johnson County,Kentucky,F31,1,139
+29101,Johnson County,Missouri,031,3,252
+29101,Johnson County,Missouri,286,1,110
+29101,Johnson County,Missouri,FF2,1,100
+48251,Johnson County,Texas,FD6,1,105
+13167,Johnson County,Georgia,FHG,1,
+48253,Jones County,Texas,F31,1,56
+41033,Josephine County,Oregon,FHS,0,1
+30045,Judith Basin County,Montana,FHX,1,84
+55057,Juneau County,Wisconsin,031,1,65
+42067,Juniata County,Pennsylvania,031,9,1236
+42067,Juniata County,Pennsylvania,061,1,135
+42067,Juniata County,Pennsylvania,FHW,1,95
+42067,Juniata County,Pennsylvania,286,1,141
+42067,Juniata County,Pennsylvania,FE2,1,138
+42067,Juniata County,Pennsylvania,F38,1,72
+42067,Juniata County,Pennsylvania,FHF,1,75
+42067,Juniata County,Pennsylvania,FJ3,0,199
+27065,Kanabec County,Minnesota,031,1,132
+17089,Kane County,Illinois,040,1,227
+48257,Kaufman County,Texas,286,1,111
+20093,Kearny County,Kansas,143,1,160
+31101,Keith County,Nebraska,143,1,159
+02122,Kenai Peninsula Borough,Alaska,FHW,1,50
+02122,Kenai Peninsula Borough,Alaska,143,2,171
+02122,Kenai Peninsula Borough,Alaska,FHF,1,63
+10001,Kent County,Delaware,031,11,1761
+10001,Kent County,Delaware,FHW,1,134
+10001,Kent County,Delaware,286,1,149
+26081,Kent County,Michigan,040,1,160
+19107,Keokuk County,Iowa,031,1,57
+06029,Kern County,California,FHF,1,78
+53033,King County,Washington,143,1,0
+36047,Kings County,New York,FHW,1,63
+46077,Kingsbury County,South Dakota,143,2,260
+46077,Kingsbury County,South Dakota,FJ2,1,121
+20097,Kiowa County,Kansas,143,1,232
+53037,Kittitas County,Washington,F35,1,192
+21119,Knott County,Kentucky,F31,1,107
+29103,Knox County,Missouri,031,1,124
+29103,Knox County,Missouri,F31,1,141
+29103,Knox County,Missouri,FJ3,0,445
+31107,Knox County,Nebraska,031,1,58
+39083,Knox County,Ohio,031,25,2843
+39083,Knox County,Ohio,FEZ,1,87
+39083,Knox County,Ohio,FHW,1,73
+39083,Knox County,Ohio,FHF,2,153
+39083,Knox County,Ohio,FHG,1,
+27071,Koochiching County,Minnesota,FD1,1,27
+27071,Koochiching County,Minnesota,FHF,1,35
+16055,Kootenai County,Idaho,FD8,1,39
+18085,Kosciusko County,Indiana,031,25,2472
+18085,Kosciusko County,Indiana,FFS,1,168
+18085,Kosciusko County,Indiana,040,1,135
+18085,Kosciusko County,Indiana,FHW,1,65
+18085,Kosciusko County,Indiana,FF2,1,99
+18085,Kosciusko County,Indiana,FHH,1,18
+18085,Kosciusko County,Indiana,FHF,1,105
+19109,Kossuth County,Iowa,040,1,381
+19109,Kossuth County,Iowa,FEX,1,52
+55063,La Crosse County,Wisconsin,031,1,116
+20099,Labette County,Kansas,031,4,407
+20099,Labette County,Kansas,061,1,110
+29105,Laclede County,Missouri,031,1,85
+29105,Laclede County,Missouri,062,1,74
+55065,Lafayette County,Wisconsin,031,8,898
+55065,Lafayette County,Wisconsin,424,1,188
+18087,LaGrange County,Indiana,031,146,17567
+18087,LaGrange County,Indiana,061,1,116
+18087,LaGrange County,Indiana,432,2,169
+18087,LaGrange County,Indiana,FHF,1,70
+26085,Lake County,Michigan,031,2,104
+30047,Lake County,Montana,031,1,129
+30047,Lake County,Montana,143,1,130
+30047,Lake County,Montana,F35,1,30
+46079,Lake County,South Dakota,FJ2,2,230
+48277,Lamar County,Texas,143,1,110
+50015,Lamoille County,Vermont,286,1,116
+38045,LaMoure County,North Dakota,FJ2,2,215
+42071,Lancaster County,Pennsylvania,FHJ,2,405
+42071,Lancaster County,Pennsylvania,031,205,28172
+42071,Lancaster County,Pennsylvania,FFS,1,189
+42071,Lancaster County,Pennsylvania,FEY,1,179
+42071,Lancaster County,Pennsylvania,061,4,943
+42071,Lancaster County,Pennsylvania,FHW,10,1320
+42071,Lancaster County,Pennsylvania,FFT,1,145
+42071,Lancaster County,Pennsylvania,286,10,1682
+42071,Lancaster County,Pennsylvania,xx,11,4758
+42071,Lancaster County,Pennsylvania,FE2,1,215
+42071,Lancaster County,Pennsylvania,F27,9,1238
+42071,Lancaster County,Pennsylvania,278,2,370
+42071,Lancaster County,Pennsylvania,FDZ,8,1333
+42071,Lancaster County,Pennsylvania,F31,1,114
+42071,Lancaster County,Pennsylvania,324,1,214
+42071,Lancaster County,Pennsylvania,FD4,1,3
+42071,Lancaster County,Pennsylvania,F38,2,229
+42071,Lancaster County,Pennsylvania,379,1,30
+42071,Lancaster County,Pennsylvania,FHM,2,297
+42071,Lancaster County,Pennsylvania,FHV,1,36
+42071,Lancaster County,Pennsylvania,414,1,481
+42071,Lancaster County,Pennsylvania,FHH,2,362
+42071,Lancaster County,Pennsylvania,432,1,70
+42071,Lancaster County,Pennsylvania,FJ3,13,4912
+42071,Lancaster County,Pennsylvania,FHG,2,
+42071,Lancaster County,Pennsylvania,zz,1,
+55067,Langlade County,Wisconsin,F31,1,55
+26087,Lapeer County,Michigan,031,3,93
+18091,LaPorte County,Indiana,040,1,90
+56021,Laramie County,Wyoming,F31,1,116
+56021,Laramie County,Wyoming,FJ3,0,5
+56021,Laramie County,Wyoming,FHG,1,
+08069,Larimer County,Colorado,143,1,121
+21123,Larue County,Kentucky,031,1,25
+08071,Las Animas County,Colorado,FHG,1,
+06035,Lassen County,California,282,1,61
+16057,Latah County,Idaho,143,1,164
+21125,Laurel County,Kentucky,031,1,62
+21125,Laurel County,Kentucky,FD7,1,88
+13175,Laurens County,Georgia,F38,1,105
+45059,Laurens County,South Carolina,061,1,56
+05075,Lawrence County,Arkansas,FDT,1,109
+17101,Lawrence County,Illinois,031,1,47
+18093,Lawrence County,Indiana,031,3,234
+29109,Lawrence County,Missouri,031,5,417
+29109,Lawrence County,Missouri,282,1,148
+29109,Lawrence County,Missouri,424,1,242
+42073,Lawrence County,Pennsylvania,031,10,1140
+47099,Lawrence County,Tennessee,031,11,1250
+40079,Le Flore County,Oklahoma,FHG,1,
+42075,Lebanon County,Pennsylvania,031,2,1270
+42075,Lebanon County,Pennsylvania,FHW,1,165
+42075,Lebanon County,Pennsylvania,286,4,655
+42075,Lebanon County,Pennsylvania,FE2,1,138
+42075,Lebanon County,Pennsylvania,FHK,2,77
+42075,Lebanon County,Pennsylvania,F27,1,210
+42075,Lebanon County,Pennsylvania,FDZ,3,453
+42075,Lebanon County,Pennsylvania,F31,1,118
+42075,Lebanon County,Pennsylvania,F38,2,393
+42075,Lebanon County,Pennsylvania,FHF,2,195
+42075,Lebanon County,Pennsylvania,FJ3,6,2253
+42075,Lebanon County,Pennsylvania,FHG,1,
+51105,Lee County,Virginia,031,1,122
+51105,Lee County,Virginia,278,1,65
+42077,Lehigh County,Pennsylvania,xx,0,2
+42077,Lehigh County,Pennsylvania,FE2,1,38
+42077,Lehigh County,Pennsylvania,F31,1,72
+42077,Lehigh County,Pennsylvania,FJ3,0,24
+16059,Lemhi County,Idaho,031,1,67
+26091,Lenawee County,Michigan,031,1,123
+26091,Lenawee County,Michigan,F38,1,49
+30049,Lewis and Clark County,Montana,FHZ,2,179
+21135,Lewis County,Kentucky,031,2,127
+29111,Lewis County,Missouri,031,3,373
+36049,Lewis County,New York,031,3,262
+36049,Lewis County,New York,040,1,58
+36049,Lewis County,New York,FHW,1,62
+36049,Lewis County,New York,286,1,214
+36049,Lewis County,New York,F31,1,50
+47101,Lewis County,Tennessee,031,1,27
+30051,Liberty County,Montana,FHZ,3,391
+39089,Licking County,Ohio,031,3,210
+39089,Licking County,Ohio,061,1,163
+01083,Limestone County,Alabama,040,1,42
+21137,Lincoln County,Kentucky,031,5,530
+21137,Lincoln County,Kentucky,FD7,1,168
+23015,Lincoln County,Maine,031,1,144
+30053,Lincoln County,Montana,031,1,135
+30053,Lincoln County,Montana,FHG,1,
+30053,Lincoln County,Montana,zz,1,
+55069,Lincoln County,Wisconsin,F31,1,145
+29115,Linn County,Missouri,031,1,102
+29115,Linn County,Missouri,061,1,13
+29115,Linn County,Missouri,xx,0,78
+29115,Linn County,Missouri,278,1,33
+41043,Linn County,Oregon,143,1,201
+41043,Linn County,Oregon,FD8,2,250
+41043,Linn County,Oregon,FHG,1,
+17105,Livingston County,Illinois,040,2,970
+17105,Livingston County,Illinois,FEX,1,190
+17105,Livingston County,Illinois,FDU,2,188
+17105,Livingston County,Illinois,FHN,3,263
+29117,Livingston County,Missouri,031,1,4
+29117,Livingston County,Missouri,xx,1,27
+36051,Livingston County,New York,031,3,374
+21141,Logan County,Kentucky,031,3,320
+21141,Logan County,Kentucky,061,1,130
+21141,Logan County,Kentucky,FHW,1,28
+21141,Logan County,Kentucky,FHF,1,160
+39091,Logan County,Ohio,031,7,738
+06037,Los Angeles County,California,FF7,3,145
+06037,Los Angeles County,California,040,1,55
+06037,Los Angeles County,California,FHW,2,44
+06037,Los Angeles County,California,FHP,1,13
+06037,Los Angeles County,California,FHF,1,18
+51109,Louisa County,Virginia,061,1,105
+28087,Lowndes County,Mississippi,FHW,1,63
+19117,Lucas County,Iowa,031,2,276
+39095,Lucas County,Ohio,040,1,78
+26095,Luce County,Michigan,031,1,2
+35029,Luna County,New Mexico,F38,1,55
+51111,Lunenburg County,Virginia,F31,1,102
+42079,Luzerne County,Pennsylvania,FDZ,1,38
+42079,Luzerne County,Pennsylvania,F31,1,45
+42081,Lycoming County,Pennsylvania,031,6,715
+42081,Lycoming County,Pennsylvania,F27,1,60
+19119,Lyon County,Iowa,040,1,640
+19119,Lyon County,Iowa,FEX,1,200
+20111,Lyon County,Kansas,031,1,85
+26097,Mackinac County,Michigan,031,1,108
+13193,Macon County,Georgia,061,2,412
+13193,Macon County,Georgia,FHF,1,80
+29121,Macon County,Missouri,031,8,631
+47111,Macon County,Tennessee,432,1,43
+06039,Madera County,California,FF8,1,29
+05087,Madison County,Arkansas,061,1,127
+18095,Madison County,Indiana,FF2,1,119
+18095,Madison County,Indiana,F35,1,71
+36053,Madison County,New York,031,4,440
+36053,Madison County,New York,xx,0,7
+36053,Madison County,New York,282,1,117
+39097,Madison County,Ohio,FFS,1,182
+39097,Madison County,Ohio,061,2,226
+39097,Madison County,Ohio,FHW,1,280
+51113,Madison County,Virginia,061,1,190
+27087,Mahnomen County,Minnesota,031,1,132
+39099,Mahoning County,Ohio,F31,1,131
+39099,Mahoning County,Ohio,FD2,1,80
+39099,Mahoning County,Ohio,FE1,1,130
+40093,Major County,Oklahoma,143,1,197
+41045,Malheur County,Oregon,143,1,135
+26101,Manistee County,Michigan,031,1,51
+26101,Manistee County,Michigan,F31,1,80
+26101,Manistee County,Michigan,FHG,2,
+55071,Manitowoc County,Wisconsin,031,1,89
+55071,Manitowoc County,Wisconsin,F31,1,122
+55073,Marathon County,Wisconsin,031,4,454
+55073,Marathon County,Wisconsin,FJ4,1,35
+55073,Marathon County,Wisconsin,FD1,1,91
+55073,Marathon County,Wisconsin,F31,1,235
+55073,Marathon County,Wisconsin,FF2,1,184
+55073,Marathon County,Wisconsin,FJ3,1,359
+01091,Marengo County,Alabama,143,1,242
+04013,Maricopa County,Arizona,FF7,1,100
+04013,Maricopa County,Arizona,040,1,185
+04013,Maricopa County,Arizona,FEX,1,23
+04013,Maricopa County,Arizona,143,1,115
+04013,Maricopa County,Arizona,FD1,1,59
+04013,Maricopa County,Arizona,432,1,12
+29125,Maries County,Missouri,031,1,127
+17121,Marion County,Illinois,031,2,86
+17121,Marion County,Illinois,286,1,124
+18097,Marion County,Indiana,040,1,226
+20115,Marion County,Kansas,143,2,270
+21155,Marion County,Kentucky,031,1,84
+28091,Marion County,Mississippi,F38,1,79
+29127,Marion County,Missouri,040,1,200
+39101,Marion County,Ohio,031,2,96
+41047,Marion County,Oregon,040,1,442
+41047,Marion County,Oregon,FEX,1,110
+41047,Marion County,Oregon,FDU,1,40
+41047,Marion County,Oregon,FHN,2,240
+41047,Marion County,Oregon,FHF,1,135
+55077,Marquette County,Wisconsin,031,6,522
+01095,Marshall County,Alabama,143,1,205
+18099,Marshall County,Indiana,031,17,1636
+18099,Marshall County,Indiana,061,1,69
+18099,Marshall County,Indiana,xx,0,12
+18099,Marshall County,Indiana,FD1,1,200
+20117,Marshall County,Kansas,031,1,69
+46091,Marshall County,South Dakota,FJ2,3,419
+47117,Marshall County,Tennessee,FDY,1,83
+18101,Martin County,Indiana,031,1,33
+18101,Martin County,Indiana,FD1,1,78
+21161,Mason County,Kentucky,031,3,270
+26105,Mason County,Michigan,F35,1,15
+26105,Mason County,Michigan,432,1,64
+54053,Mason County,West Virginia,031,1,134
+02170,Matanuska-Susitna Borough,Alaska,FDT,1,47
+02170,Matanuska-Susitna Borough,Alaska,FHF,1,18
+02170,Matanuska-Susitna Borough,Alaska,FJ3,0,3
+40097,Mayes County,Oklahoma,031,5,392
+40097,Mayes County,Oklahoma,143,1,145
+30055,McCone County,Montana,FHX,1,63
+46087,McCook County,South Dakota,FJ2,3,305
+29119,McDonald County,Missouri,031,1,111
+17109,McDonough County,Illinois,031,2,296
+42083,McKean County,Pennsylvania,031,1,181
+42083,McKean County,Pennsylvania,F27,2,93
+17113,McLean County,Illinois,040,2,1122
+47107,McMinn County,Tennessee,FHQ,1,116
+47109,McNairy County,Tennessee,031,2,207
+47109,McNairy County,Tennessee,FHQ,0,1
+20113,McPherson County,Kansas,143,6,1330
+46089,McPherson County,South Dakota,FJ2,3,416
+20119,Meade County,Kansas,143,1,150
+30059,Meagher County,Montana,FHZ,1,101
+26107,Mecosta County,Michigan,031,8,903
+39103,Medina County,Ohio,031,7,571
+39103,Medina County,Ohio,FF7,2,125
+39103,Medina County,Ohio,040,1,274
+39103,Medina County,Ohio,FHP,1,45
+39103,Medina County,Ohio,FD9,1,72
+27093,Meeker County,Minnesota,061,1,146
+39105,Meigs County,Ohio,031,1,136
+21165,Menifee County,Kentucky,031,1,30
+06047,Merced County,California,143,3,772
+21167,Mercer County,Kentucky,282,1,132
+29129,Mercer County,Missouri,031,4,322
+39107,Mercer County,Ohio,031,7,153
+42085,Mercer County,Pennsylvania,031,29,2875
+42085,Mercer County,Pennsylvania,FF8,1,15
+42085,Mercer County,Pennsylvania,282,1,73
+42085,Mercer County,Pennsylvania,FD1,1,85
+42085,Mercer County,Pennsylvania,432,1,110
+08077,Mesa County,Colorado,FD6,1,105
+21169,Metcalfe County,Kentucky,031,1,50
+18103,Miami County,Indiana,031,2,103
+18103,Miami County,Indiana,FFT,1,79
+39109,Miami County,Ohio,FFT,1,140
+39109,Miami County,Ohio,FF2,2,95
+39109,Miami County,Ohio,F35,3,364
+39109,Miami County,Ohio,C51,1,96
+26111,Midland County,Michigan,FD2,1,43
+42087,Mifflin County,Pennsylvania,031,35,3609
+42087,Mifflin County,Pennsylvania,061,1,220
+42087,Mifflin County,Pennsylvania,143,2,334
+42087,Mifflin County,Pennsylvania,282,1,119
+42087,Mifflin County,Pennsylvania,FDZ,1,134
+42087,Mifflin County,Pennsylvania,432,1,114
+42087,Mifflin County,Pennsylvania,FHF,1,218
+42087,Mifflin County,Pennsylvania,FJ3,0,10
+27095,Mille Lacs County,Minnesota,031,3,190
+29131,Miller County,Missouri,286,1,60
+46097,Miner County,South Dakota,FJ2,1,113
+54057,Mineral County,West Virginia,031,1,103
+26113,Missaukee County,Michigan,031,1,144
+13205,Mitchell County,Georgia,FHF,1,103
+19131,Mitchell County,Iowa,031,1,200
+19131,Mitchell County,Iowa,143,1,100
+19131,Mitchell County,Iowa,xx,1,114
+19131,Mitchell County,Iowa,F31,1,48
+19131,Mitchell County,Iowa,FHF,1,74
+19131,Mitchell County,Iowa,FJ3,1,99
+06049,Modoc County,California,FD6,1,40
+08081,Moffat County,Colorado,F31,1,107
+29135,Moniteau County,Missouri,xx,1,460
+29135,Moniteau County,Missouri,FDZ,1,138
+29135,Moniteau County,Missouri,FD4,1,47
+29135,Moniteau County,Missouri,FHF,1,30
+29135,Moniteau County,Missouri,FJ3,1,156
+54061,Monongalia County,West Virginia,070,1,13
+19135,Monroe County,Iowa,031,1,122
+21171,Monroe County,Kentucky,FEZ,1,364
+21171,Monroe County,Kentucky,143,1,188
+21171,Monroe County,Kentucky,FDY,1,86
+29137,Monroe County,Missouri,031,4,457
+29137,Monroe County,Missouri,062,1,34
+39111,Monroe County,Ohio,031,5,475
+39111,Monroe County,Ohio,040,1,97
+47123,Monroe County,Tennessee,070,1,56
+47123,Monroe County,Tennessee,FHQ,1,123
+54063,Monroe County,West Virginia,282,1,49
+54063,Monroe County,West Virginia,FF2,1,95
+55081,Monroe County,Wisconsin,031,16,1961
+55081,Monroe County,Wisconsin,FDT,1,26
+26117,Montcalm County,Michigan,031,9,687
+26117,Montcalm County,Michigan,143,1,150
+26117,Montcalm County,Michigan,xx,2,318
+19137,Montgomery County,Iowa,143,1,110
+21173,Montgomery County,Kentucky,F31,1,80
+24031,Montgomery County,Maryland,040,1,10
+24031,Montgomery County,Maryland,FHW,1,42
+36057,Montgomery County,New York,031,15,1906
+36057,Montgomery County,New York,414,1,88
+39113,Montgomery County,Ohio,FHJ,1,49
+39113,Montgomery County,Ohio,FF2,2,168
+39113,Montgomery County,Ohio,F35,3,350
+42091,Montgomery County,Pennsylvania,FHW,1,37
+42091,Montgomery County,Pennsylvania,286,1,126
+42091,Montgomery County,Pennsylvania,FHF,1,35
+42093,Montour County,Pennsylvania,031,6,602
+42093,Montour County,Pennsylvania,FHM,1,95
+08085,Montrose County,Colorado,143,1,112
+08085,Montrose County,Colorado,FFT,1,9
+08085,Montrose County,Colorado,FD8,1,70
+46101,Moody County,South Dakota,143,1,130
+46101,Moody County,South Dakota,FJ2,1,112
+37125,Moore County,North Carolina,F31,1,77
+47127,Moore County,Tennessee,FDY,1,48
+01103,Morgan County,Alabama,061,2,131
+21175,Morgan County,Kentucky,F31,1,62
+29141,Morgan County,Missouri,143,3,511
+29141,Morgan County,Missouri,286,1,171
+29141,Morgan County,Missouri,xx,4,872
+29141,Morgan County,Missouri,F38,1,137
+29141,Morgan County,Missouri,FHM,1,30
+29141,Morgan County,Missouri,FJ3,1,310
+29141,Morgan County,Missouri,FHG,1,
+39115,Morgan County,Ohio,031,1,91
+39115,Morgan County,Ohio,061,1,117
+47129,Morgan County,Tennessee,031,2,173
+47129,Morgan County,Tennessee,432,1,101
+27097,Morrison County,Minnesota,031,1,106
+39117,Morrow County,Ohio,031,13,1175
+17139,Moultrie County,Illinois,031,10,1070
+17139,Moultrie County,Illinois,061,1,195
+17139,Moultrie County,Illinois,286,1,203
+27099,Mower County,Minnesota,FJ1,1,52
+21177,Muhlenberg County,Kentucky,FJ3,0,7
+41051,Multnomah County,Oregon,FF8,1,78
+13213,Murray County,Georgia,F31,1,65
+26121,Muskegon County,Michigan,031,1,49
+26121,Muskegon County,Michigan,FHF,1,19
+39119,Muskingum County,Ohio,031,5,449
+39119,Muskingum County,Ohio,F31,1,130
+30065,Musselshell County,Montana,031,1,76
+30065,Musselshell County,Montana,FHX,2,42
+04017,Navajo County,Arizona,143,1,25
+48349,Navarro County,Texas,FHJ,1,30
+48349,Navarro County,Texas,FHF,1,30
+51125,Nelson County,Virginia,FHG,1,
+20131,Nemaha County,Kansas,040,2,459
+20131,Nemaha County,Kansas,FEX,1,120
+20131,Nemaha County,Kansas,FDU,1,25
+20131,Nemaha County,Kansas,FHN,1,25
+31127,Nemaha County,Nebraska,432,1,27
+31127,Nemaha County,Nebraska,FHF,1,66
+20133,Neosho County,Kansas,031,2,405
+36061,New York County,New York,070,1,12
+36061,New York County,New York,143,1,25
+26123,Newaygo County,Michigan,031,5,455
+26123,Newaygo County,Michigan,FHW,1,37
+26123,Newaygo County,Michigan,FHF,1,35
+29145,Newton County,Missouri,031,1,14
+29145,Newton County,Missouri,282,1,82
+36063,Niagara County,New York,031,1,37
+21181,Nicholas County,Kentucky,031,3,408
+18113,Noble County,Indiana,031,14,1589
+39121,Noble County,Ohio,031,4,434
+29147,Nodaway County,Missouri,031,1,56
+29147,Nodaway County,Missouri,282,1,123
+27107,Norman County,Minnesota,031,1,77
+37131,Northampton County,North Carolina,F31,1,93
+42097,Northumberland County,Pennsylvania,FHJ,1,80
+42097,Northumberland County,Pennsylvania,031,7,811
+42097,Northumberland County,Pennsylvania,286,1,181
+42097,Northumberland County,Pennsylvania,F27,1,200
+42097,Northumberland County,Pennsylvania,FDZ,1,135
+42097,Northumberland County,Pennsylvania,F38,1,43
+42097,Northumberland County,Pennsylvania,FJ3,0,11
+28103,Noxubee County,Mississippi,143,3,684
+28103,Noxubee County,Mississippi,FHF,1,156
+48355,Nueces County,Texas,F35,0,1
+26125,Oakland County,Michigan,FF7,1,85
+26127,Oceana County,Michigan,031,3,251
+26127,Oceana County,Michigan,FFT,1,77
+26127,Oceana County,Michigan,379,1,28
+45073,Oconee County,South Carolina,FHF,1,225
+55083,Oconto County,Wisconsin,F31,1,132
+53047,Okanogan County,Washington,143,1,110
+40107,Okfuskee County,Oklahoma,FHW,1,55
+36065,Oneida County,New York,031,6,823
+36067,Onondaga County,New York,FF7,1,55
+36069,Ontario County,New York,xx,1,443
+36069,Ontario County,New York,FJ3,1,234
+06059,Orange County,California,143,1,15
+18117,Orange County,Indiana,031,4,523
+36071,Orange County,New York,070,2,468
+29149,Oregon County,Missouri,031,1,68
+36073,Orleans County,New York,031,2,128
+36073,Orleans County,New York,414,1,280
+50019,Orleans County,Vermont,031,1,110
+20139,Osage County,Kansas,031,1,85
+20139,Osage County,Kansas,278,1,115
+26133,Osceola County,Michigan,031,6,580
+26135,Oscoda County,Michigan,FD1,1,10
+26135,Oscoda County,Michigan,F31,1,78
+36075,Oswego County,New York,031,3,404
+36077,Otsego County,New York,031,7,602
+40115,Ottawa County,Oklahoma,FDT,1,200
+27111,Otter Tail County,Minnesota,031,3,260
+47133,Overton County,Tennessee,FHG,1,
+18119,Owen County,Indiana,FHF,1,24
+21187,Owen County,Kentucky,016,1,104
+16073,Owyhee County,Idaho,143,1,150
+23017,Oxford County,Maine,286,1,129
+18121,Parke County,Indiana,031,10,1351
+48369,Parmer County,Texas,143,1,150
+12101,Pasco County,Florida,061,1,38
+39125,Paulding County,Ohio,040,2,759
+31133,Pawnee County,Nebraska,031,2,168
+16075,Payette County,Idaho,143,1,95
+16075,Payette County,Idaho,FD8,1,60
+16075,Payette County,Idaho,FHG,1,
+40119,Payne County,Oklahoma,FHF,1,130
+48371,Pecos County,Texas,143,1,85
+54071,Pendleton County,West Virginia,F48,1,44
+23019,Penobscot County,Maine,FDY,1,51
+23019,Penobscot County,Maine,FHG,1,
+17143,Peoria County,Illinois,040,2,885
+17143,Peoria County,Illinois,FHN,1,40
+55091,Pepin County,Wisconsin,031,2,246
+31135,Perkins County,Nebraska,143,1,188
+39127,Perry County,Ohio,031,3,169
+39127,Perry County,Ohio,282,1,87
+42099,Perry County,Pennsylvania,031,7,1375
+42099,Perry County,Pennsylvania,286,1,222
+42099,Perry County,Pennsylvania,FJ3,2,741
+42099,Perry County,Pennsylvania,FHG,1,
+47135,Perry County,Tennessee,FEZ,2,259
+47135,Perry County,Tennessee,143,1,156
+29159,Pettis County,Missouri,031,2,36
+29159,Pettis County,Missouri,FDT,1,85
+29159,Pettis County,Missouri,424,1,416
+42101,Philadelphia County,Pennsylvania,FDZ,1,25
+30071,Phillips County,Montana,FHX,2,95
+39129,Pickaway County,Ohio,031,1,97
+01107,Pickens County,Alabama,143,1,55
+45077,Pickens County,South Carolina,FHF,1,72
+17149,Pike County,Illinois,031,1,43
+29163,Pike County,Missouri,031,5,799
+39131,Pike County,Ohio,031,2,150
+39131,Pike County,Ohio,F35,0,11
+04019,Pima County,Arizona,040,1,80
+04021,Pinal County,Arizona,F31,1,42
+27115,Pine County,Minnesota,031,1,103
+12103,Pinellas County,Florida,070,1,24
+27117,Pipestone County,Minnesota,FJ2,1,90
+37147,Pitt County,North Carolina,143,1,240
+51143,Pittsylvania County,Virginia,031,2,101
+54075,Pocahontas County,West Virginia,F48,1,28
+05113,Polk County,Arkansas,424,1,39
+27119,Polk County,Minnesota,031,1,103
+29167,Polk County,Missouri,031,3,342
+41053,Polk County,Oregon,F35,1,115
+47139,Polk County,Tennessee,FHQ,1,171
+55095,Polk County,Wisconsin,031,2,142
+30073,Pondera County,Montana,FHZ,5,647
+28115,Pontotoc County,Mississippi,031,1,184
+39133,Portage County,Ohio,031,5,619
+55097,Portage County,Wisconsin,031,2,41
+18127,Porter County,Indiana,040,1,40
+42105,Potter County,Pennsylvania,031,2,208
+30077,Powell County,Montana,282,1,95
+20151,Pratt County,Kansas,FF2,1,86
+20151,Pratt County,Kansas,F35,1,96
+39135,Preble County,Ohio,031,1,62
+39135,Preble County,Ohio,FF2,3,339
+39135,Preble County,Ohio,F35,3,400
+39135,Preble County,Ohio,FD9,1,82
+26141,Presque Isle County,Michigan,031,1,90
+55099,Price County,Wisconsin,031,1,63
+55099,Price County,Wisconsin,FJ3,0,5
+08101,Pueblo County,Colorado,F31,1,91
+18131,Pulaski County,Indiana,040,1,280
+29171,Putnam County,Missouri,031,2,116
+47141,Putnam County,Tennessee,143,1,135
+47141,Putnam County,Tennessee,FHQ,0,1
+24035,Queen Anne's County,Maryland,FFS,1,82
+36081,Queens County,New York,FF7,1,34
+36081,Queens County,New York,FHW,1,45
+48379,Rains County,Texas,286,1,1110
+05121,Randolph County,Arkansas,424,1,295
+13243,Randolph County,Georgia,FHW,1,65
+17157,Randolph County,Illinois,031,1,19
+18135,Randolph County,Indiana,031,1,95
+29175,Randolph County,Missouri,031,3,79
+29175,Randolph County,Missouri,F31,1,88
+38073,Ransom County,North Dakota,FJ2,1,170
+30081,Ravalli County,Montana,031,1,50
+30081,Ravalli County,Montana,FD8,1,60
+29177,Ray County,Missouri,282,1,135
+48387,Red River County,Texas,143,1,218
+20155,Reno County,Kansas,031,5,403
+20155,Reno County,Kansas,061,3,565
+20155,Reno County,Kansas,FHW,1,188
+20155,Reno County,Kansas,FD1,1,72
+17159,Richland County,Illinois,031,1,47
+17159,Richland County,Illinois,310,1,112
+39139,Richland County,Ohio,031,7,343
+39139,Richland County,Ohio,FF7,1,350
+39139,Richland County,Ohio,FF8,1,295
+39139,Richland County,Ohio,040,1,175
+39139,Richland County,Ohio,FEX,1,58
+39139,Richland County,Ohio,xx,3,1100
+39139,Richland County,Ohio,FD9,1,202
+55103,Richland County,Wisconsin,FHJ,1,110
+55103,Richland County,Wisconsin,031,7,425
+55103,Richland County,Wisconsin,FD1,1,85
+55103,Richland County,Wisconsin,FHG,1,
+13245,Richmond County,Georgia,FD5,1,84
+51159,Richmond County,Virginia,031,1,96
+51159,Richmond County,Virginia,414,1,32
+19159,Ringgold County,Iowa,031,2,183
+08105,Rio Grande County,Colorado,031,1,149
+18137,Ripley County,Indiana,031,1,148
+51770,Roanoke city,Virginia,FF2,1,121
+46109,Roberts County,South Dakota,FJ2,1,106
+55105,Rock County,Wisconsin,031,1,64
+55105,Rock County,Wisconsin,F31,1,65
+51165,Rockingham County,Virginia,FHW,1,280
+51165,Rockingham County,Virginia,143,1,135
+51165,Rockingham County,Virginia,F31,1,113
+51165,Rockingham County,Virginia,FF3,1,486
+51165,Rockingham County,Virginia,FF4,1,222
+51165,Rockingham County,Virginia,FF5,1,581
+51165,Rockingham County,Virginia,F48,7,828
+51165,Rockingham County,Virginia,FHF,1,30
+51165,Rockingham County,Virginia,FJ3,1,446
+40131,Rogers County,Oklahoma,031,2,16
+38079,Rolette County,North Dakota,FHF,1,85
+20163,Rooks County,Kansas,xx,0,15
+30087,Rosebud County,Montana,031,1,112
+39141,Ross County,Ohio,031,1,31
+39141,Ross County,Ohio,282,1,102
+39141,Ross County,Ohio,F31,1,81
+39141,Ross County,Ohio,FF5,1,105
+39141,Ross County,Ohio,FHV,1,39
+39141,Ross County,Ohio,414,2,566
+18139,Rush County,Indiana,031,1,275
+55107,Rusk County,Wisconsin,031,2,159
+55107,Rusk County,Wisconsin,FDT,1,150
+55107,Rusk County,Wisconsin,FHF,1,73
+37161,Rutherford County,North Carolina,031,1,115
+37161,Rutherford County,North Carolina,F31,1,57
+50021,Rutland County,Vermont,040,1,26
+08109,Saguache County,Colorado,143,1,196
+34033,Salem County,New Jersey,278,1,93
+17165,Saline County,Illinois,031,1,113
+17165,Saline County,Illinois,310,1,111
+06073,San Diego County,California,FF7,1,235
+06073,San Diego County,California,040,1,40
+06073,San Diego County,California,FEX,1,9
+06073,San Diego County,California,FHP,2,13
+35045,San Juan County,New Mexico,F31,1,160
+35047,San Miguel County,New Mexico,143,1,75
+46111,Sanborn County,South Dakota,FJ2,1,197
+30089,Sanders County,Montana,031,1,62
+30089,Sanders County,Montana,FHF,2,160
+35043,Sandoval County,New Mexico,FFT,2,41
+39143,Sandusky County,Ohio,F31,1,69
+26151,Sanilac County,Michigan,031,8,861
+26151,Sanilac County,Michigan,FHR,1,95
+26151,Sanilac County,Michigan,FE1,1,223
+12115,Sarasota County,Florida,031,2,182
+12115,Sarasota County,Florida,FF7,1,31
+12115,Sarasota County,Florida,040,1,90
+12115,Sarasota County,Florida,FEX,1,0
+12115,Sarasota County,Florida,061,1,113
+12115,Sarasota County,Florida,FHW,1,154
+12115,Sarasota County,Florida,143,1,35
+12115,Sarasota County,Florida,FHF,2,67
+55111,Sauk County,Wisconsin,031,7,875
+55111,Sauk County,Wisconsin,FF2,1,245
+55113,Sawyer County,Wisconsin,FD1,1,150
+36095,Schoharie County,New York,031,1,79
+26153,Schoolcraft County,Michigan,FD1,1,8
+29197,Schuyler County,Missouri,031,3,306
+29197,Schuyler County,Missouri,FHW,1,81
+29197,Schuyler County,Missouri,FJ3,0,24
+36097,Schuyler County,New York,xx,0,124
+42107,Schuylkill County,Pennsylvania,031,1,95
+42107,Schuylkill County,Pennsylvania,FFT,1,37
+42107,Schuylkill County,Pennsylvania,286,2,290
+42107,Schuylkill County,Pennsylvania,F27,1,40
+42107,Schuylkill County,Pennsylvania,FJ3,1,210
+39145,Scioto County,Ohio,031,1,62
+29199,Scotland County,Missouri,031,1,12
+29199,Scotland County,Missouri,FFU,1,192
+29199,Scotland County,Missouri,FDZ,1,185
+29199,Scotland County,Missouri,FJ3,5,1077
+20171,Scott County,Kansas,143,1,187
+20173,Sedgwick County,Kansas,040,1,53
+20173,Sedgwick County,Kansas,143,1,137
+36099,Seneca County,New York,031,7,1056
+36099,Seneca County,New York,286,1,181
+36099,Seneca County,New York,F38,1,130
+36099,Seneca County,New York,FJ3,2,707
+47153,Sequatchie County,Tennessee,031,1,49
+31159,Seward County,Nebraska,FHF,1,100
+29203,Shannon County,Missouri,031,1,27
+55115,Shawano County,Wisconsin,031,4,463
+55117,Sheboygan County,Wisconsin,031,1,6
+29205,Shelby County,Missouri,424,1,74
+48419,Shelby County,Texas,FD6,1,35
+51171,Shenandoah County,Virginia,F48,1,87
+48421,Sherman County,Texas,143,1,139
+27143,Sibley County,Minnesota,040,1,80
+27143,Sibley County,Minnesota,FEX,1,14
+27143,Sibley County,Minnesota,FHY,1,123
+27143,Sibley County,Minnesota,FJ1,1,92
+21213,Simpson County,Kentucky,061,2,231
+28129,Smith County,Mississippi,143,1,110
+51173,Smyth County,Virginia,F31,1,63
+53061,Snohomish County,Washington,FHF,1,25
+42109,Snyder County,Pennsylvania,031,7,496
+42109,Snyder County,Pennsylvania,061,1,170
+42109,Snyder County,Pennsylvania,xx,0,124
+42109,Snyder County,Pennsylvania,FE2,1,61
+42109,Snyder County,Pennsylvania,F27,2,275
+42109,Snyder County,Pennsylvania,F31,1,130
+42109,Snyder County,Pennsylvania,FD2,1,195
+42109,Snyder County,Pennsylvania,FHU,0,2
+42109,Snyder County,Pennsylvania,FHV,4,580
+42109,Snyder County,Pennsylvania,414,3,784
+42109,Snyder County,Pennsylvania,FJ3,1,347
+42109,Snyder County,Pennsylvania,FHG,1,
+42111,Somerset County,Pennsylvania,031,7,1293
+42111,Somerset County,Pennsylvania,061,1,278
+42111,Somerset County,Pennsylvania,282,1,148
+42111,Somerset County,Pennsylvania,FF2,1,183
+42111,Somerset County,Pennsylvania,FJ3,0,4
+46115,Spink County,South Dakota,FJ2,4,490
+53063,Spokane County,Washington,FHX,1,125
+29183,St. Charles County,Missouri,040,1,46
+29185,St. Clair County,Missouri,031,3,373
+55109,St. Croix County,Wisconsin,031,3,331
+29187,St. Francois County,Missouri,FDT,1,70
+29187,St. Francois County,Missouri,FHQ,1,96
+18141,St. Joseph County,Indiana,031,3,172
+18141,St. Joseph County,Indiana,040,1,63
+18141,St. Joseph County,Indiana,FHT,1,161
+26149,St. Joseph County,Michigan,031,14,1749
+26149,St. Joseph County,Michigan,061,1,100
+36089,St. Lawrence County,New York,FHJ,1,75
+36089,St. Lawrence County,New York,031,22,2663
+24037,St. Mary's County,Maryland,031,4,549
+24037,St. Mary's County,Maryland,286,1,111
+24037,St. Mary's County,Maryland,414,2,623
+24037,St. Mary's County,Maryland,FJ3,0,2
+06099,Stanislaus County,California,FFT,1,36
+06099,Stanislaus County,California,FHS,1,30
+06099,Stanislaus County,California,FF2,1,129
+06099,Stanislaus County,California,F35,2,446
+17175,Stark County,Illinois,040,1,242
+17175,Stark County,Illinois,FEX,1,120
+39151,Stark County,Ohio,031,10,602
+39151,Stark County,Ohio,061,1,95
+39151,Stark County,Ohio,FD1,2,250
+39151,Stark County,Ohio,FHF,2,516
+18149,Starke County,Indiana,FHF,1,16
+27145,Stearns County,Minnesota,FE1,1,107
+18151,Steuben County,Indiana,031,1,187
+36101,Steuben County,New York,031,11,1440
+36101,Steuben County,New York,xx,0,80
+36101,Steuben County,New York,FJ3,0,17
+27149,Stevens County,Minnesota,040,2,353
+27149,Stevens County,Minnesota,FEX,1,380
+53065,Stevens County,Washington,286,1,96
+53065,Stevens County,Washington,FD8,1,86
+29207,Stoddard County,Missouri,016,1,120
+05137,Stone County,Arkansas,061,1,93
+05137,Stone County,Arkansas,FHF,2,37
+33019,Sullivan County,New Hampshire,F31,1,46
+54089,Summers County,West Virginia,031,1,118
+39153,Summit County,Ohio,FF7,1,220
+39153,Summit County,Ohio,FF8,2,328
+39153,Summit County,Ohio,FHP,1,136
+01119,Sumter County,Alabama,143,2,215
+18155,Switzerland County,Indiana,031,4,470
+19171,Tama County,Iowa,031,1,24
+21217,Taylor County,Kentucky,031,1,155
+55119,Taylor County,Wisconsin,031,9,900
+55119,Taylor County,Wisconsin,xx,0,64
+55119,Taylor County,Wisconsin,FJ3,0,40
+17179,Tazewell County,Illinois,FF8,1,405
+17179,Tazewell County,Illinois,040,3,1506
+51185,Tazewell County,Virginia,031,1,93
+51185,Tazewell County,Virginia,061,1,53
+06103,Tehama County,California,143,1,35
+06103,Tehama County,California,FD6,1,64
+30099,Teton County,Montana,FHZ,3,395
+29215,Texas County,Missouri,031,3,302
+53067,Thurston County,Washington,286,1,151
+36107,Tioga County,New York,031,3,136
+42117,Tioga County,Pennsylvania,F31,1,106
+42117,Tioga County,Pennsylvania,FD2,1,105
+42117,Tioga County,Pennsylvania,F38,1,49
+18157,Tippecanoe County,Indiana,040,1,300
+18157,Tippecanoe County,Indiana,F35,1,9
+21219,Todd County,Kentucky,031,4,496
+21219,Todd County,Kentucky,xx,1,376
+21219,Todd County,Kentucky,FD4,1,102
+21219,Todd County,Kentucky,FHU,1,98
+21219,Todd County,Kentucky,FHM,2,285
+21219,Todd County,Kentucky,FJ3,1,35
+27153,Todd County,Minnesota,031,6,1254
+27153,Todd County,Minnesota,F31,1,108
+09013,Tolland County,Connecticut,040,1,685
+09013,Tolland County,Connecticut,FEX,1,4
+30101,Toole County,Montana,FHZ,5,438
+55121,Trempealeau County,Wisconsin,031,4,446
+21221,Trigg County,Kentucky,031,4,610
+21221,Trigg County,Kentucky,FHU,1,184
+21221,Trigg County,Kentucky,FJ3,0,1
+47169,Trousdale County,Tennessee,031,1,62
+39155,Trumbull County,Ohio,031,44,5044
+39155,Trumbull County,Ohio,FF7,1,15
+06107,Tulare County,California,FF8,1,10
+06109,Tuolumne County,California,FHS,1,82
+06109,Tuolumne County,California,FF2,1,70
+46125,Turner County,South Dakota,FJ2,1,75
+39157,Tuscarawas County,Ohio,031,34,3128
+39157,Tuscarawas County,Ohio,FFS,1,46
+39157,Tuscarawas County,Ohio,061,2,234
+39157,Tuscarawas County,Ohio,FHW,1,134
+26157,Tuscola County,Michigan,031,8,968
+16083,Twin Falls County,Idaho,143,2,488
+36111,Ulster County,New York,070,4,817
+41059,Umatilla County,Oregon,FHX,1,73
+41059,Umatilla County,Oregon,FD8,1,108
+17181,Union County,Illinois,286,1,179
+19175,Union County,Iowa,031,2,172
+19175,Union County,Iowa,424,1,145
+41061,Union County,Oregon,FD8,1,153
+42119,Union County,Pennsylvania,031,1,53
+42119,Union County,Pennsylvania,061,1,88
+42119,Union County,Pennsylvania,143,1,200
+42119,Union County,Pennsylvania,286,1,136
+42119,Union County,Pennsylvania,xx,3,1286
+42119,Union County,Pennsylvania,FDZ,1,212
+42119,Union County,Pennsylvania,FHH,1,97
+42119,Union County,Pennsylvania,432,1,55
+42119,Union County,Pennsylvania,FJ3,0,172
+46127,Union County,South Dakota,F31,1,51
+13293,Upson County,Georgia,432,1,15
+49049,Utah County,Utah,061,1,42
+48463,Uvalde County,Texas,143,1,120
+35061,Valencia County,New Mexico,F31,1,108
+19177,Van Buren County,Iowa,031,5,500
+19177,Van Buren County,Iowa,FJ3,0,183
+26159,Van Buren County,Michigan,031,2,227
+39161,Van Wert County,Ohio,031,2,70
+39161,Van Wert County,Ohio,FEX,1,58
+42121,Venango County,Pennsylvania,031,4,392
+29217,Vernon County,Missouri,031,2,172
+29217,Vernon County,Missouri,143,1,155
+29217,Vernon County,Missouri,xx,1,75
+29217,Vernon County,Missouri,FHQ,1,95
+55123,Vernon County,Wisconsin,031,29,3544
+55123,Vernon County,Wisconsin,143,1,93
+55123,Vernon County,Wisconsin,F35,1,21
+48469,Victoria County,Texas,143,1,60
+39163,Vinton County,Ohio,031,2,194
+51810,Virginia Beach city,Virginia,061,1,85
+18169,Wabash County,Indiana,FF2,1,234
+18169,Wabash County,Indiana,F35,1,84
+18169,Wabash County,Indiana,FE1,1,152
+27159,Wadena County,Minnesota,031,1,160
+23027,Waldo County,Maine,031,1,149
+38099,Walsh County,North Dakota,143,1,190
+17187,Warren County,Illinois,031,1,134
+17187,Warren County,Illinois,310,1,70
+21227,Warren County,Kentucky,031,2,140
+42123,Warren County,Pennsylvania,031,9,916
+47177,Warren County,Tennessee,031,1,212
+47177,Warren County,Tennessee,282,1,117
+56043,Washakie County,Wyoming,143,1,125
+55129,Washburn County,Wisconsin,031,1,38
+18175,Washington County,Indiana,031,6,811
+18175,Washington County,Indiana,143,1,232
+19183,Washington County,Iowa,FHJ,1,100
+19183,Washington County,Iowa,031,5,610
+19183,Washington County,Iowa,061,1,61
+19183,Washington County,Iowa,FDT,1,45
+19183,Washington County,Iowa,FHW,1,134
+19183,Washington County,Iowa,432,1,48
+21229,Washington County,Kentucky,031,1,122
+24043,Washington County,Maryland,FDW,3,270
+24043,Washington County,Maryland,286,1,138
+24043,Washington County,Maryland,FHF,1,46
+24043,Washington County,Maryland,FD7,8,1820
+28151,Washington County,Mississippi,143,1,220
+36115,Washington County,New York,031,3,169
+39167,Washington County,Ohio,031,1,85
+42125,Washington County,Pennsylvania,061,1,133
+55135,Waupaca County,Wisconsin,031,3,295
+55137,Waushara County,Wisconsin,031,4,438
+55137,Waushara County,Wisconsin,F31,1,125
+13305,Wayne County,Georgia,FFS,1,85
+17191,Wayne County,Illinois,031,4,479
+17191,Wayne County,Illinois,286,1,210
+18177,Wayne County,Indiana,031,10,1045
+19185,Wayne County,Iowa,031,6,962
+21231,Wayne County,Kentucky,016,1,141
+26163,Wayne County,Michigan,FF7,1,16
+26163,Wayne County,Michigan,040,1,142
+26163,Wayne County,Michigan,FHP,1,24
+36117,Wayne County,New York,031,5,506
+36117,Wayne County,New York,FFU,1,82
+36117,Wayne County,New York,FJ3,3,638
+39169,Wayne County,Ohio,031,102,9130
+39169,Wayne County,Ohio,FFS,1,78
+39169,Wayne County,Ohio,FF7,1,42
+39169,Wayne County,Ohio,040,2,1353
+39169,Wayne County,Ohio,FEX,1,190
+39169,Wayne County,Ohio,FHW,2,113
+39169,Wayne County,Ohio,143,1,270
+39169,Wayne County,Ohio,FDX,1,230
+39169,Wayne County,Ohio,FD1,1,130
+39169,Wayne County,Ohio,F31,1,107
+39169,Wayne County,Ohio,FHF,1,95
+39169,Wayne County,Ohio,FHR,1,164
+39169,Wayne County,Ohio,FD9,1,137
+39169,Wayne County,Ohio,FE1,1,117
+39169,Wayne County,Ohio,FHG,2,
+42127,Wayne County,Pennsylvania,286,1,53
+42127,Wayne County,Pennsylvania,FDZ,1,28
+47183,Weakley County,Tennessee,031,2,173
+21233,Webster County,Kentucky,310,1,104
+29225,Webster County,Missouri,031,16,2586
+29225,Webster County,Missouri,FDT,1,239
+18179,Wells County,Indiana,FHJ,1,50
+18179,Wells County,Indiana,031,5,110
+18179,Wells County,Indiana,040,2,1485
+42129,Westmoreland County,Pennsylvania,061,1,80
+56045,Weston County,Wyoming,031,1,84
+26165,Wexford County,Michigan,031,1,227
+48481,Wharton County,Texas,143,1,240
+30107,Wheatland County,Montana,FHZ,3,458
+13311,White County,Georgia,FF2,1,71
+18181,White County,Indiana,040,1,165
+47185,White County,Tennessee,282,1,245
+17195,Whiteside County,Illinois,031,1,60
+17195,Whiteside County,Illinois,379,1,28
+18183,Whitley County,Indiana,031,2,266
+21235,Whitley County,Kentucky,FDY,1,74
+24045,Wicomico County,Maryland,FDT,1,122
+39171,Williams County,Ohio,031,2,61
+39171,Williams County,Ohio,FFT,1,85
+20205,Wilson County,Kansas,143,1,260
+19191,Winneshiek County,Iowa,FJ3,0,9
+27169,Winona County,Minnesota,031,4,555
+54105,Wirt County,West Virginia,031,1,122
+55141,Wood County,Wisconsin,031,3,326
+17203,Woodford County,Illinois,040,4,2006
+17203,Woodford County,Illinois,FEX,2,560
+17203,Woodford County,Illinois,432,1,120
+24047,Worcester County,Maryland,FHW,1,51
+24047,Worcester County,Maryland,286,1,98
+19195,Worth County,Iowa,031,1,94
+19195,Worth County,Iowa,FJ3,0,4
+29229,Wright County,Missouri,031,4,462
+29229,Wright County,Missouri,143,1,196
+36121,Wyoming County,New York,031,2,177
+36121,Wyoming County,New York,061,1,74
+36121,Wyoming County,New York,FHW,1,28
+36121,Wyoming County,New York,FF2,1,72
+51197,Wythe County,Virginia,061,1,170
+37197,Yadkin County,North Carolina,031,1,135
+53077,Yakima County,Washington,FFT,1,49
+53077,Yakima County,Washington,F35,1,54
+41071,Yamhill County,Oregon,FHW,1,38
+41071,Yamhill County,Oregon,FFT,0,1
+46135,Yankton County,South Dakota,FJ2,1,113
+36123,Yates County,New York,061,1,95
+36123,Yates County,New York,xx,6,2475
+36123,Yates County,New York,FDZ,1,156
+36123,Yates County,New York,FD2,1,79
+36123,Yates County,New York,FHF,1,37
+36123,Yates County,New York,FJ3,0,203
+04025,Yavapai County,Arizona,040,1,49
+04025,Yavapai County,Arizona,143,1,90
+05149,Yell County,Arkansas,062,1,72
+05149,Yell County,Arkansas,432,1,51
+30111,Yellowstone County,Montana,FHZ,1,122
+42133,York County,Pennsylvania,031,8,1210
+42133,York County,Pennsylvania,FDV,4,256
+42133,York County,Pennsylvania,FFT,1,74
+42133,York County,Pennsylvania,286,1,127
+42133,York County,Pennsylvania,FE2,1,120
+42133,York County,Pennsylvania,FHK,1,49
+42133,York County,Pennsylvania,F27,1,124
+04027,Yuma County,Arizona,143,1,60
+48505,Zapata County,Texas,040,1,7
+48505,Zapata County,Texas,FEX,1,0
+46137,Ziebach County,South Dakota,FHF,1,15

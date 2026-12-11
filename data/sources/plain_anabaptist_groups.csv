@@ -1,0 +1,78 @@
+group_code,group,tradition
+031,"Amish Groups, undifferentiated",amish
+016,Ambassadors Amish-Mennonite,amish_mennonite
+FFS,Anabaptist Disciples of Christ,amish_mennonite
+061,Beachy Amish Mennonite Churches,amish_mennonite
+062,Berea Amish-Mennonite,amish_mennonite
+278,Maranatha Amish-Mennonite,amish_mennonite
+282,Mennonite Christian Fellowship,amish_mennonite
+310,Midwest Beachy Amish-Mennonite,amish_mennonite
+zz,Reconciliation Amish,amish_mennonite
+424,Tampico Amish Mennonite,amish_mennonite
+432,Unaffiliated Amish-Mennonite (Conservative),amish_mennonite
+FHH,Unaffiliated Amish-Mennonite (Spring Garden network),amish_mennonite
+FF7,Apostolic Christian Church (Nazarene) - East Conference,apostolic_christian
+FF8,Apostolic Christian Church (Nazarene) - West Conference,apostolic_christian
+040,Apostolic Christian Church of America,apostolic_christian
+FEX,Apostolic Christian Faith,apostolic_christian
+FDU,Christian Apostolic Church / CAC-Fairbury,apostolic_christian
+FHN,German Apostolic Christian Church,apostolic_christian
+FHP,Nazarene Christian Congregation (Side A or B),apostolic_christian
+FJ4,German Baptist Brethren,german_baptist
+FHS,Old Brethren (California),german_baptist
+FHT,Old Brethren (Goshen),german_baptist
+FD3,Old Brethren German Baptist,german_baptist
+FF2,Old German Baptist Brethren,german_baptist
+F35,"Old German Baptist Brethren, New Conference",german_baptist
+C51,Old Order German Baptist Church,german_baptist
+324,Old Order River Brethren,german_baptist
+FFT,Dunkard Brethren Church,german_baptist
+FHK,Independent Conservative Brethren,german_baptist
+FHX,Dariusleut Hutterite,hutterite
+FHY,Hutterite Christian Communities,hutterite
+FHZ,Lehrerleut Hutterite,hutterite
+FJ1,Schmiedeleut Hutterite Group 1,hutterite
+FJ2,Schmiedeleut Hutterite Group 2,hutterite
+xx,Groffdale Mennonite Conference,old_order_mennonite
+FHQ,Hoover Old Order Mennonite Church,old_order_mennonite
+FFU,Meadow Springs Old Order Mennonite,old_order_mennonite
+FD4,Old Wenger Mennonite Church,old_order_mennonite
+FF3,Original Virginia Conference Old Order Mennonite,old_order_mennonite
+FHU,Orthodox Mennonite Church,old_order_mennonite
+FF4,Pleasant View Old Order (Virginia) Mennonite Conference,old_order_mennonite
+FHM,Reidenbach Mennonite,old_order_mennonite
+FF5,Riverdale Old Order (Virginia) Mennonite Conference,old_order_mennonite
+FHV,Stauffer Mennonite (independent groups),old_order_mennonite
+414,Stauffer Mennonite Church,old_order_mennonite
+FJ3,Weaverland Mennonite Conference,old_order_mennonite
+FD9,Wisler Mennonite Conference (Ohio),old_order_mennonite
+FE1,Wisler Mennonite Conference (Ohio-Indiana),old_order_mennonite
+FEY,Appalachian Mennonite Church,conservative_mennonite
+FDT,Bethel Fellowship Mennonite Churches,conservative_mennonite
+FHW,Biblical Mennonite Alliance,conservative_mennonite
+FDV,Conservative Mennonite Churches of York and Adams Counties PA,conservative_mennonite
+FDW,Cumberland Valley Mennonite Church,conservative_mennonite
+286,Eastern Pennsylvania Mennonite Church,conservative_mennonite
+FDX,Haven Mennonite Fellowship,conservative_mennonite
+FE2,Hope Mennonite Fellowship,conservative_mennonite
+F27,Keystone Mennonite Fellowship,conservative_mennonite
+FDY,Little Flock Mennonite Churches,conservative_mennonite
+FDZ,Mid-Atlantic Mennonite Fellowship,conservative_mennonite
+FD1,Midwest Mennonite Fellowship,conservative_mennonite
+F31,Nationwide Fellowship Mennonite Churches,conservative_mennonite
+FD2,Northeastern Mennonite Conference,conservative_mennonite
+F38,Pilgrim Mennonite Conference,conservative_mennonite
+FD5,South Atlantic Mennonite Conference,conservative_mennonite
+F48,Southeastern Mennonite Conference,conservative_mennonite
+FHF,Unaffiliated Conservative Mennonite,conservative_mennonite
+FD6,Unaffiliated Conservative Mennonite (Grandview fellowship),conservative_mennonite
+FHR,Unaffiliated Mennonite (Wisler Christian Fellowship),conservative_mennonite
+FD7,Washington-Franklin Mennonite Conference,conservative_mennonite
+FD8,Western Conservative Mennonite Fellowship,conservative_mennonite
+379,Reformed Mennonite Church,holdeman_reformed
+FHJ,Agape Christian Fellowship,intentionalist
+FEZ,Believers in Christ,intentionalist
+FHG,Charity / Remnant Churches,intentionalist
+FF1,Christian Communities,intentionalist
+070,"Bruderhof Communities, Inc.",bruderhof
+143,"Church of God in Christ, Mennonite",holdeman_reformed
